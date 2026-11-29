@@ -1746,21 +1746,6 @@
       "fileSize": 5143
     },
     {
-      "path": "mods/createarscompact-1.20.6.jar",
-      "hashes": {
-        "sha512": "59b98d40d780b653197801efba13da946be19562bf5bab9ec343332e28dcb1105ccbf5ef6d03dee02ede91faff4b7dbb289949caf6413fee45e564e3a354326c",
-        "sha1": "a0b02324669617a1388f4e6c245c8d1024c684a4"
-      },
-      "env": {
-        "server": "required",
-        "client": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/edZTqBgP/versions/unM4rEAm/createarscompact-1.20.6.jar"
-      ],
-      "fileSize": 1433941
-    },
-    {
       "path": "mods/colorfulhearts-neoforge-1.21.1-10.5.9.jar",
       "hashes": {
         "sha1": "ec63110d126cf95dabe220116bd394e701265de7",
