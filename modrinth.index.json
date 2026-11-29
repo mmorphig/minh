@@ -1086,21 +1086,6 @@
       "fileSize": 1568347
     },
     {
-      "path": "mods/alcohol_industry-2.2.3.jar",
-      "hashes": {
-        "sha1": "5c8f3650dbb471abd0b5bdf8fbd44543f6911969",
-        "sha512": "b779181a177ecb2f2609859556dc5edf241af8c2688fc9ff021ece03949c99c8cc2d9bfcca4869449f7c5781ebb4efddfd27e758d43f7b016de85537970baea4"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/DK0udKSN/versions/yAiMVopq/alcohol_industry-2.2.3.jar"
-      ],
-      "fileSize": 146756
-    },
-    {
       "path": "mods/applied_kjs-1.0.0.jar",
       "hashes": {
         "sha1": "0405e5ff2e3e575f192e944f881222781bfaf747",
