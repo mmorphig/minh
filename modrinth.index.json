@@ -4669,6 +4669,51 @@
         "https://cdn.modrinth.com/data/mo64mR1W/versions/kyNrtsUY/morejs-neoforge-1.21.1-0.16.0.jar"
       ],
       "fileSize": 157690
+    },
+    {
+      "path": "mods/expandedae-2.1.1.jar",
+      "hashes": {
+        "sha1": "c4db013f83e569b016da329b3ddc9c14acc75d7d",
+        "sha512": "5d6b0c7430d6f1f2bdb2cb38832ee27d0b28402d16171a9fe746d0275ba54c288405b64b9ad269c010aadd729e82ddeb61b9550c0361c6e1ece2c0bdc77a4b23"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/ayN3DZKb/versions/Iw2gl7Lb/expandedae-2.1.1.jar"
+      ],
+      "fileSize": 496713
+    },
+    {
+      "path": "mods/Stellar.View-1.21.1-0.5.3-NeoForge.jar",
+      "hashes": {
+        "sha512": "a8e44decd95bacfafb19a2b70130e750328ba11a0ad9fc88dbfbcfb80bfacb11a80e7f7c47a7517490dc149b9e39d42576d417576cb0e338608f3dfca06d2d08",
+        "sha1": "261694bb91958c8f6b86fc04001d9c8b56d4348c"
+      },
+      "env": {
+        "client": "required",
+        "server": "unsupported"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/Iairjv0A/versions/g6rSPP7e/Stellar.View-1.21.1-0.5.3-NeoForge.jar"
+      ],
+      "fileSize": 566497
+    },
+    {
+      "path": "pointblank/Drooling_WW2_Pack_1.4.zip",
+      "hashes": {
+        "sha512": "19d59219c949ba62a071a3e15f5614cf8f9747d2350d9f6877ebba4ace695390b0883566f9572ea001388a8975a395d3e9e57d7973eef4cf53c9202f638ead97",
+        "sha1": "26e35355ee1428b4f22e1774635ca53a6628a7a2"
+      },
+      "env": {
+        "client": "required",
+        "server": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/jRdtUMqt/versions/tWJ22SQn/Drooling_WW2_Pack_1.4.zip"
+      ],
+      "fileSize": 4213382
     }
   ],
   "dependencies": {
