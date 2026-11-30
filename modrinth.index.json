@@ -3876,19 +3876,19 @@
       "fileSize": 56348
     },
     {
-      "path": "mods/Stargate.Journey-1.21.1-0.6.48-hotfix1.jar",
+      "path": "mods/Stargate.Journey-1.21.1-0.6.54.jar",
       "hashes": {
-        "sha512": "58b8b80f3514049522347f30b9cda1d34f6210ac1f22aaa37e27f2df4f6208c15c7c45aaa7752bade91d82dddb5782710755f403836e04de4aff74c43acc6f10",
-        "sha1": "b592f4bc52445f9a6d4892fdaf44e75a31b5acdc"
+        "sha512": "787f7fe33291f387f2af3e7be2c13a4d5acdf46bff1ed25fa0753ddd4874cda2b1ab9d7ea5ea52288036a7145e6c7d8f5d2abec81774012dc2ea2cc691728e55",
+        "sha1": "082143833d29f65f2b5a17d7a8abe0ea9e6df288"
       },
       "env": {
-        "client": "required",
-        "server": "required"
+        "server": "required",
+        "client": "required"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/qlc8dxM6/versions/mN7N7svf/Stargate.Journey-1.21.1-0.6.48-hotfix1.jar"
+        "https://cdn.modrinth.com/data/qlc8dxM6/versions/C9jX8BNz/Stargate.Journey-1.21.1-0.6.54.jar"
       ],
-      "fileSize": 10613299
+      "fileSize": 11641051
     },
     {
       "path": "mods/create_train_parts-0.5.2-1.21.1-6.0.10-281.jar",
@@ -4699,6 +4699,21 @@
         "https://cdn.modrinth.com/data/jRdtUMqt/versions/tWJ22SQn/Drooling_WW2_Pack_1.4.zip"
       ],
       "fileSize": 4213382
+    },
+    {
+      "path": "mods/apothic-pointblank-1.1.0.jar",
+      "hashes": {
+        "sha512": "f5e7a9e57a99f455c97562bd83008547c6dfccd3f2a3cec19b7f0b32c3633330953ba73adabba785ba6670a2e7f19aa15851b72fae4a105fe3c476df44b7c4bc",
+        "sha1": "4b87a609ac36c1f94235d94e126741b053b17fe3"
+      },
+      "env": {
+        "server": "required",
+        "client": "required"
+      },
+      "downloads": [
+        "https://cdn.modrinth.com/data/NSKk28z6/versions/te9EcsV4/apothic-pointblank-1.1.0.jar"
+      ],
+      "fileSize": 109858
     }
   ],
   "dependencies": {
