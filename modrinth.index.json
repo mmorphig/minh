@@ -1386,19 +1386,19 @@
       "fileSize": 105784
     },
     {
-      "path": "mods/Modern-Industrialization-2.5.12.jar",
+      "path": "mods/Modern-Industrialization-2.5.14.jar",
       "hashes": {
-        "sha512": "c4816b70ab2530cd087f9aef2b97723ff6e2cdf63163c5c27c1b6ee8153d0826ae8cf413d00a4ac96f8ece2da781409cddb6d8f1f93fc88f255b10be3a6437bc",
-        "sha1": "20be5747c0c7f175f691f77de6df055be86d1a7a"
+        "sha512": "ab556b0a3c393b636acda387fbfcb24e69a759dc20f23300d448ec8ad9d0c840567ce2009a5a48a85bfee9959ca29f3df53c4802f50ee9934550f2a4b507ff5a",
+        "sha1": "8f122913d132df703a5b68c911f1c9fb41e8b3b1"
       },
       "env": {
-        "client": "required",
-        "server": "required"
+        "server": "required",
+        "client": "required"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/Gov5Dboq/versions/xGrDqc07/Modern-Industrialization-2.5.12.jar"
+        "https://cdn.modrinth.com/data/Gov5Dboq/versions/RlOkEiCK/Modern-Industrialization-2.5.14.jar"
       ],
-      "fileSize": 7311721
+      "fileSize": 7350768
     },
     {
       "path": "mods/tracks_plus-1.0.6b6.jar",
@@ -3366,19 +3366,19 @@
       "fileSize": 10422
     },
     {
-      "path": "mods/tesseract-api-neoforge-1.12.20-1.21.1.jar",
+      "path": "mods/tesseract-api-neoforge-1.12.23-1.21.1.jar",
       "hashes": {
-        "sha512": "720345b77f554db86af25f395b68ca93410d840329ed597a7377207d68e870e41288812b61a270e629e2c21d17481fa565943eba9cac74698630b2fe7cb59820",
-        "sha1": "25ed2de62a32c7fba35701663f2c169ed368f942"
+        "sha512": "1e85b2c82d51373a91aaad9ac2d35758c3c47bd5412dc5f8f0b96336fe1f2069ca965e337f9a71b32bddf837a3a382aa8200a84a0c6d9c11e127cf23776d521b",
+        "sha1": "dc507b6889728e5027342a2df7cc64488d3afb75"
       },
       "env": {
         "client": "required",
         "server": "required"
       },
       "downloads": [
-        "https://cdn.modrinth.com/data/pHNT1iyc/versions/6vPblZTq/tesseract-api-neoforge-1.12.20-1.21.1.jar"
+        "https://cdn.modrinth.com/data/pHNT1iyc/versions/9C8kj9IH/tesseract-api-neoforge-1.12.23-1.21.1.jar"
       ],
-      "fileSize": 768957
+      "fileSize": 774197
     },
     {
       "path": "mods/AdvancedAE-1.6.12-1.21.1.jar",
@@ -4699,21 +4699,6 @@
         "https://cdn.modrinth.com/data/jRdtUMqt/versions/tWJ22SQn/Drooling_WW2_Pack_1.4.zip"
       ],
       "fileSize": 4213382
-    },
-    {
-      "path": "mods/apothic-pointblank-1.1.0.jar",
-      "hashes": {
-        "sha512": "f5e7a9e57a99f455c97562bd83008547c6dfccd3f2a3cec19b7f0b32c3633330953ba73adabba785ba6670a2e7f19aa15851b72fae4a105fe3c476df44b7c4bc",
-        "sha1": "4b87a609ac36c1f94235d94e126741b053b17fe3"
-      },
-      "env": {
-        "server": "required",
-        "client": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/NSKk28z6/versions/te9EcsV4/apothic-pointblank-1.1.0.jar"
-      ],
-      "fileSize": 109858
     }
   ],
   "dependencies": {
