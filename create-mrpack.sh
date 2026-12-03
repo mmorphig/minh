@@ -67,7 +67,7 @@ git clone https://github.com/mmorphig/Modern-Industrialization.git
 
 chmod +x ./gradlew
 
-./gradlew runData build #Norhtstar need to generate data
+./gradlew runData build #Northstar need to generate data
 
 mv $MINH_ROOTDIR/build/mods/Northstar-Redux/build/libs/*+1.21.1.jar $MINH_ROOTDIR/build/minh/overrides/mods #move only the required jar, no javadoc or sources
 
