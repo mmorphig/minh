@@ -16,13 +16,13 @@ ServerEvents.recipes(event => {
       "item_inputs": [
         {
           "amount": 1,
-          "item": `kubejs:${material}_ingot`
+          "item": `modern_industrialization:${material}_ingot`
         }
       ],
       "item_outputs": [
         {
           "amount": 1,
-          "item": `kubejs:${material}_dust`
+          "item": `modern_industrialization:${material}_dust`
         }
       ],
     }).id(`kubejs:${material}_ingot_macerating`)
@@ -34,13 +34,13 @@ ServerEvents.recipes(event => {
       "item_inputs": [
         {
           "amount": 1,
-          "item": `kubejs:${material}_plate`
+          "item": `modern_industrialization:${material}_plate`
         }
       ],
       "item_outputs": [
         {
           "amount": 1,
-          "item": `kubejs:${material}_dust`
+          "item": `modern_industrialization:${material}_dust`
         }
       ]
     }).id(`kubejs:${material}_plate_macerating`)
@@ -52,13 +52,13 @@ ServerEvents.recipes(event => {
       "item_inputs": [
         {
           "amount": 1,
-          "item": `kubejs:${material}_ingot`
+          "item": `modern_industrialization:${material}_ingot`
         }
       ],
       "item_outputs": [
         {
           "amount": 1,
-          "item": `kubejs:${material}_plate`
+          "item": `modern_industrialization:${material}_plate`
         }
       ]
     }).id(`kubejs:${material}_plate_compressor`)
@@ -70,13 +70,13 @@ ServerEvents.recipes(event => {
       "item_inputs": [
         {
           "amount": 1,
-          "item": `kubejs:${material}_plate`
+          "item": `modern_industrialization:${material}_plate`
         }
       ],
       "item_outputs": [
         {
           "amount": 1,
-          "item": `kubejs:${material}_wire`
+          "item": `modern_industrialization:${material}_wire`
         }
       ]
     }).id(`kubejs:${material}_wiremill`)
@@ -93,7 +93,7 @@ ServerEvents.recipes(event => {
           },
           {
             "amount": 3,
-            "item": `kubejs:${material}_wire`
+            "item": `modern_industrialization:${material}_wire`
           }
         ],
         "item_outputs": [
@@ -111,7 +111,7 @@ ServerEvents.recipes(event => {
         "item_inputs": [
           {
             "amount": 3,
-            "item": `kubejs:${material}_wire`
+            "item": `modern_industrialization:${material}_wire`
           }
         ],
         "fluid_inputs": [
@@ -135,7 +135,7 @@ ServerEvents.recipes(event => {
         "item_inputs": [
           {
             "amount": 3,
-            "item": `kubejs:${material}_wire`
+            "item": `modern_industrialization:${material}_wire`
           }
         ],
         "fluid_inputs": [
@@ -157,7 +157,7 @@ ServerEvents.recipes(event => {
         'AAA',
         'BBB'
       ], {
-        A: `kubejs:${material}_wire`,
+        A: `modern_industrialization:${material}_wire`,
         B: 'modern_industrialization:rubber_sheet'
       }).id(`kubejs:${material}_cable_crafting`)
     
@@ -174,12 +174,12 @@ ServerEvents.recipes(event => {
         "item_outputs": [
           {
             "amount": 1,
-            "item": `kubejs:${material}_coil`
+            "item": `modern_industrialization:${material}_coil`
           }
         ]
       }).id(`kubejs:${material}_coil_assembler`)
 
-      event.shaped(`kubejs:${material}_coil`, [
+      event.shaped(`modern_industrialization:${material}_coil`, [
         'AAA',
         'A A',
         'AAA'
