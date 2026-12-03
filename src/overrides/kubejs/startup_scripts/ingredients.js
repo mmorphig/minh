@@ -47,53 +47,6 @@ StartupEvents.registry('item', event => {
   event.create('bottle_casting_mold')
     .displayName('Bottle Mold')
     .tag('c:casting_molds')
-  
-  event.create('raw_promethium')
-    .tag('c:raw_materials')
-    .tag('c:raw_materials/promethium')
-
-  event.create('promethium_dust')
-    .tag('c:dusts')
-    .tag('c:dusts/promethium')
-
-  event.create('promethium')
-    .tag('minecraft:beacon_payment_items')
-
-  event.create('nichrome_dust')
-    .tag('c:dusts')
-    .tag('c:dusts/nichrome')
-
-  event.create('nichrome_ingot')
-    .tag('c:ingots')
-    .tag('c:ingots/nichrome')
-
-  event.create('nichrome_hot_ingot')
-
-  event.create('nichrome_plate')
-    .tag('c:plates')
-    .tag('c:plates/nichrome')
-
-  event.create('nichrome_wire')
-
-  event.create('tpv_alloy_dust')
-    .displayName('TPV Alloy Dust')
-    .tag('c:dusts')
-    .tag('c:dusts/tpv_alloy')
-
-  event.create('tpv_alloy_ingot')
-    .displayName('TPV Alloy Ingot')
-    .tag('c:ingots')
-    .tag('c:ingots/tpv_alloy')
-
-  event.create('tpv_alloy_hot_ingot')
-    .displayName('Hot TPV Alloy Ingot')
-
-  event.create('tpv_alloy_plate')
-    .displayName('TPV Alloy Plate')
-    .tag('c:plates')
-    .tag('c:plates/tpv_alloy')
-
-  event.create('tpv_alloy_wire')
 
   event.create('alumina_dust')
     .tag('c:dusts')
@@ -128,22 +81,6 @@ StartupEvents.registry('item', event => {
   event.create('rocket_fuel_canister')
 
   event.create('blank_record')
-
-  event.create('pure_gold_dust')
-    .tag('c:dusts')
-    .tag('c:dusts/pure_gold')
-
-  event.create('pure_gold_ingot')
-    .tag('c:ingots')
-    .tag('c:ingots/pure_gold')
-
-  event.create('pure_gold_plate')
-    .tag('c:plates')
-    .tag('c:plates/pure_gold')
-  
-  event.create('pure_gold_wire')
-
-  event.create('pure_gold_fine_wire')
 
   event.create('nand_unit')
     .displayName('NAND Flash')
@@ -376,29 +313,6 @@ StartupEvents.registry('block', event => {
     .tag('northstar:heavy_blocks')
     .tag('northstar:tier_1_heat_resistance')
     .tag('sable:super_heavy')
-
-  event.create('nichrome_coil')
-    .displayName('Nichrome Coil')
-    .fullBlock(true)
-    .soundType('metal')
-    .hardness(1)
-    .resistance(10)
-    .requiresTool(true)
-    .tag('minecraft:mineable/pickaxe')
-    .tag('minecraft:incorrect_for_gold_tool')
-    .tag('minecraft:incorrect_for_wooden_tool')
-  
-  event.create('tpv_alloy_coil')
-    .displayName('TPV Alloy Coil')
-    .fullBlock(true)
-    .soundType('metal')
-    .hardness(1)
-    .resistance(10)
-    .requiresTool(true)
-    .tag('minecraft:mineable/pickaxe')
-    .tag('minecraft:incorrect_for_iron_tool')
-    .tag('minecraft:incorrect_for_gold_tool')
-    .tag('minecraft:incorrect_for_wooden_tool')
   
   /*function machineHull(tier) {
     event.create(`${tier}_machine_hull`)

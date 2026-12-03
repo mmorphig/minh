@@ -278,7 +278,7 @@ ServerEvents.recipes(event => {
       },
       {
         "amount": 6,
-        "item": "kubejs:pure_gold_fine_wire"
+        "item": "modern_industrialization:pure_gold_fine_wire"
       }
     ],
     "item_outputs": [
@@ -351,7 +351,7 @@ ServerEvents.recipes(event => {
         "amount": 1
       },
       {
-        "item": "kubejs:pure_gold_plate",
+        "item": "modern_industrialization:pure_gold_plate",
         "amount": 4
       }
     ],

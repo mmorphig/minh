@@ -485,7 +485,7 @@ ServerEvents.recipes(event => {
     ],
     "item_outputs": [
       {
-        "item": "kubejs:pure_gold_dust",
+        "item": "modern_industrialization:pure_gold_dust",
         "amount": 1
       },
       {

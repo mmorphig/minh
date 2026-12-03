@@ -67,7 +67,7 @@ ServerEvents.recipes(event => {
     "item_outputs": [
       {
         "amount": 5,
-        "item": "kubejs:nichrome_dust"
+        "item": "modern_industrialization:nichrome_dust"
       }
     ]
   }).id("kubejs:nichrome_dust_mixing")
@@ -93,7 +93,7 @@ ServerEvents.recipes(event => {
     "item_outputs": [
       {
         "amount": 7,
-        "item": "kubejs:tpv_alloy_dust"
+        "item": "modern_industrialization:tpv_alloy_dust"
       }
     ]
   }).id("kubejs:tpv_dust_mixing")

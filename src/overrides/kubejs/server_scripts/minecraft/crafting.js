@@ -435,7 +435,7 @@ ServerEvents.recipes(event => {
   )
 
   event.replaceInput({ output: "modern_industrialization:highly_advanced_machine_casing" },
-    "modern_industrialization:titanium_plate", "kubejs:tpv_alloy_plate"
+    "modern_industrialization:titanium_plate", "modern_industrialization:tpv_alloy_plate"
   )
 
   event.shapeless(

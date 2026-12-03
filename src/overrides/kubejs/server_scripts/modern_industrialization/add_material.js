@@ -347,13 +347,13 @@ ServerEvents.recipes(event => {
     "item_inputs": [
       {
         "amount": 1,
-        "item": `kubejs:pure_gold_wire`
+        "item": `modern_industrialization:pure_gold_wire`
       }
     ],
     "item_outputs": [
       {
         "amount": 1,
-        "item": `kubejs:pure_gold_fine_wire`
+        "item": `modern_industrialization:pure_gold_fine_wire`
       }
     ]
   }).id(`kubejs:pure_gold_fine_wiremill`)
@@ -364,12 +364,12 @@ ServerEvents.recipes(event => {
     "duration": 200,
     "item_inputs": [
       {
-        "item": "kubejs:pure_gold_dust",
+        "item": "modern_industrialization:pure_gold_dust",
         "amount": 1
       }
     ],
     "item_outputs": {
-      "item": "kubejs:pure_gold_ingot",
+      "item": "modern_industrialization:pure_gold_ingot",
       "amount": 1
     },
     "process_conditions": [

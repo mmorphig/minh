@@ -73,7 +73,7 @@ ServerEvents.recipes(event => {
     },
     'item_input': {
       'count': 4,
-      'item': 'kubejs:pure_gold_ingot'
+      'item': 'modern_industrialization:pure_gold_ingot'
     },
     'item_output': {
       'count': 1,
