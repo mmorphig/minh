@@ -345,3 +345,60 @@ MIMachineEvents.registerMachines(event => {
 })
 
 //#endregion
+
+//#region High-Energy Particle Irradiator
+
+let HIGH_ENERGY_IRRADIATOR
+
+MIMachineEvents.registerRecipeTypes(event => {
+  HIGH_ENERGY_IRRADIATOR = event.register('high_energy_particle_irradiator')
+    .withItemInputs()
+    .withItemOutputs()
+})
+
+//TODO: use proper shape, advanced nuclear blocks as casing and custom front texture
+
+MIMachineEvents.registerMachines(event => {
+  const hatches = event.hatchOf(
+    "item_input",
+    "item_output",
+    "energy_input"
+  )
+
+  const casing = event.memberOfBlock(
+    "modern_industrialization:highly_advanced_machine_casing"
+  )
+
+  const nuclear = event.memberOfBlock(
+    "modern_industrialization:nuclear_casing"
+  )
+
+  const shape = event.layeredShape('ev', [
+    ['HHH', 'NNN', 'HHH'],
+    ['HCH', 'N N', 'HCH'],
+    ['H#H', 'NNN', 'HHH']
+  ])
+    .key("H", casing, hatches)
+    .key("N", nuclear, null)
+    .key("C", casing, null)
+    .build()
+
+  event.simpleElectricCraftingMultiBlock(
+    'High-Energy Particle Irradiator',
+    'high_energy_particle_irradiator',
+    HIGH_ENERGY_IRRADIATOR,
+    shape,
+    event.progressBar(77, 33, 'arrow'),
+    slots => slots.addSlot(46, 35),
+    slots => slots.addSlot(102, 35),
+    slots => {},
+    slots => {},
+    'ev',
+    'particle_accelerator',
+    true,
+    false,
+    false
+  )
+})
+
+//#endregion
