@@ -50,6 +50,7 @@ Add osmium obtaining from platinum-group stuff (oh so I understand why the platl
 Add naquadah as a trace material in some veins? non-overworld?<br>
 Add trace promethium obtaining from uraninite, native promethium on new planet?<br>
 Add extra-terrestrial ore veins.<br>
+Cables need to have their transfer rate in materials.json.<br>
 
 # Bees...
 
