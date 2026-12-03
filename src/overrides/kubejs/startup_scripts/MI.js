@@ -4,7 +4,7 @@
 // public static CableTier MV = new CableTier("mv", "MV", "Medium Voltage", 32*4, MIBlockKeys.ADVANCED_MACHINE_HULL);
 
 // Modified a bit from GT's tiers, to have more consistency
-MIRegistrationEvents.registerCableTiers(event => {
+/*MIRegistrationEvents.registerCableTiers(event => {
   event.register("inv", "InV", "Insane Voltage",  8192*4, 'modern_industrialization:insane_machine_hull')
   event.register("luv", "LuV", "Ludicrous Voltage", 8192*4*4, 'modern_industrialization:ludicrous_machine_hull')
   event.register("mev", "MeV", "Mega Voltage", 8192*4*4*4, 'modern_industrialization:mega_machine_hull')
@@ -15,7 +15,7 @@ MIRegistrationEvents.registerCableTiers(event => {
   event.register("umv", "UMV", "Mega Ultimate Voltage", 8192*4*4*4*4*4*4*4*4, 'modern_industrialization:mega_ultimate_machine_hull')
   event.register("uxv", "UXV", "Extended Ultimate Voltage", 8192*4*4*4*4*4*4*4*4*4, 'modern_industrialization:extended_ultimate_machine_hull')
   event.register("max", "MAX", "Maximum Voltage", 8192*4*4*4*4*4*4*4*4*4*4, 'modern_industrialization:max_machine_hull')
-})
+})*/
 
 // public void createMaterial(String englishName, String materialName, int color, Consumer<MaterialBuilderJSWrapper> builder) {
 /*

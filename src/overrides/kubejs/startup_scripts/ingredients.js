@@ -400,7 +400,7 @@ StartupEvents.registry('block', event => {
     .tag('minecraft:incorrect_for_gold_tool')
     .tag('minecraft:incorrect_for_wooden_tool')
   
-  function machineHull(tier) {
+  /*function machineHull(tier) {
     event.create(`${tier}_machine_hull`)
       .fullBlock(true)
       .soundType('metal')
@@ -421,7 +421,7 @@ StartupEvents.registry('block', event => {
   machineHull('insanely_ultimate')
   machineHull('mega_ultimate')
   machineHull('ultimate')
-  machineHull('extended_ultimate')
+  machineHull('extended_ultimate')*/
 })
 
 ItemEvents.modification(event => {
