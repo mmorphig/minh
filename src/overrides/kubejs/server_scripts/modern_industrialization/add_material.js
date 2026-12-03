@@ -379,22 +379,4 @@ ServerEvents.recipes(event => {
       }
     ]
   }).id("kubejs:pure_gold_ebf")
-
-  event.custom({
-    "type": "modern_industrialization:canning",
-    "eu": 2,
-    "duration": 100,
-    "item_inputs": {
-      "item": `minecraft:glass_bottle`,
-      "amount": 1
-    },
-    "fluid_inputs": {
-      "fluid": "create_enchantment_industry:experience",
-      "amount": 10
-    },
-    "item_outputs": {
-      "item": `minecraft:experience_bottle`,
-      "amount": 1
-    }
-  })
 })

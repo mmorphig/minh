@@ -439,7 +439,7 @@ ServerEvents.recipes(event => {
   )
 
   event.shapeless(
-    Item.of("created:polished_rose_quartz", 1),
+    Item.of("create:polished_rose_quartz", 1),
     [
       Ingredient.of("biomesoplenty:rose_quartz_chunk", 1),
       Ingredient.of("modern_industrialization:wax", 1)
