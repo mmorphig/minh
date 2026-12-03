@@ -78,6 +78,24 @@ ServerEvents.recipes(event => {
     "item_inputs": [
       {
         "amount": 1,
+        "item": "biomesoplenty:rose_quartz_chunk"
+      }
+    ],
+    "item_outputs": [
+      {
+        "amount": 1,
+        "item": "create:polished_rose_quartz"
+      }
+    ]
+  }).id("kubejs:rose_quartz_compressing_pob")
+
+  event.custom({
+    "type": "modern_industrialization:compressor",
+    "duration": 300,
+    "eu": 8,
+    "item_inputs": [
+      {
+        "amount": 1,
         "item": "create_redstone_additions:cyan_quartz"
       }
     ],

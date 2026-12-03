@@ -438,6 +438,14 @@ ServerEvents.recipes(event => {
     "modern_industrialization:titanium_plate", "kubejs:tpv_alloy_plate"
   )
 
+  event.shapeless(
+    Item.of("created:polished_rose_quartz", 1),
+    [
+      Ingredient.of("biomesoplenty:rose_quartz_chunk", 1),
+      Ingredient.of("modern_industrialization:wax", 1)
+    ]
+  )
+
   event.remove({ output: "modern_industrialization:electric_blast_furnace" })
   event.shaped("modern_industrialization:electric_blast_furnace", [
     'BAB',

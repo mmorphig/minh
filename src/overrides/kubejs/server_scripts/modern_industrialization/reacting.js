@@ -567,4 +567,26 @@ ServerEvents.recipes(event => {
       }
     ]
   }).id("kubejs:eye_of_ender_reactor")
+
+  event.custom({
+    "type": "modern_industrialization:chemical_reactor",
+    "duration": 100,
+    "eu": 8,
+    "item_inputs": [
+      {
+        "amount": 1,
+        "item": "biomesoplenty:rose_quartz_chunk"
+      },
+      {
+        "amount": 1,
+        "item": "modern_industrialization:wax"
+      }
+    ],
+    "item_outputs": [
+      {
+        "amount": 1,
+        "item": "create:polished_rose_quartz"
+      }
+    ]
+  }).id("kubejs:rose_quartz_compressing_pob")
 })
