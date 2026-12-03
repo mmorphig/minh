@@ -7,6 +7,22 @@
     "modern_industrialization:tpv_alloy_coil": {
       "batch_size": 64,
       "eu_cost_multiplier": 0.75
+    },
+    "modern_industrialization:hss_g_coil": {
+      "batch_size": 64,
+      "eu_cost_multiplier": 0.50
+    },
+    "modern_industrialization:tantalum_carbide_coil": {
+      "batch_size": 128,
+      "eu_cost_multiplier": 0.75
+    },
+    "modern_industrialization:naquadah_alloy_coil": {
+      "batch_size": 128,
+      "eu_cost_multiplier": 0.50
+    },
+    "modern_industrialization:chaos_coil": {
+      "batch_size": 256,
+      "eu_cost_multiplier": 0.75
     }
   }
 }

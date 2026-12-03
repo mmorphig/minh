@@ -195,15 +195,13 @@ MIMaterialEvents.modifyMaterial("silver", event => {
   })
 })
 
-// Voltage capacity of the coils is only 2^x while tiers are 4^x
-// Which means that every tier allows more and more total machines and overclocks
-// Some tiers have 2 coils though, to even it out
 MIMachineEvents.addEbfTiers(event => {
-  event.add("modern_industrialization:nichrome_coil", 256, "Nichrome")
-  event.add("modern_industrialization:tpv_alloy_coil", 512, "TPV Alloy")
-  event.add("modern_industrialization:hss_g_coil", 1024, "HSS-G")
-  event.add("modern_industrialization:tantalum_carbide_coil", 2048, "Tantalum Carbide")
-  event.add("modern_industrialization:chaos_coil", 4096, "Chaos")
+  event.add("modern_industrialization:nichrome_coil", 512, "Nichrome")
+  event.add("modern_industrialization:tpv_alloy_coil", 2048, "TPV Alloy")
+  event.add("modern_industrialization:hss_g_coil", 8192, "HSS-G")
+  event.add("modern_industrialization:tantalum_carbide_coil", 16384, "Tantalum Carbide")
+  event.add("modern_industrialization:naquadah_alloy_coil", 65536, "Naquadah Alloy")
+  event.add("modern_industrialization:chaos_coil", 262144, "Chaos")
 })
 
 MIRegistrationEvents.registerFluidNeutronInteractions(event => {

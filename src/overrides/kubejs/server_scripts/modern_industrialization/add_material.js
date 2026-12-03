@@ -1,4 +1,13 @@
 ServerEvents.recipes(event => {
+  // Tiers
+  const CUPRONICKEL = 32
+  const KANTHAL = 128
+  const NICHROME = 512
+  const TPV = 2048
+  const HSS_G = 8192
+  const TANTALUM_CARBIDE = 16384
+  const CHAOS = 65536
+
   function addMaterialRecipes(material, hasCoil) {
     event.custom({
       "type": "modern_industrialization:macerator",
@@ -301,17 +310,17 @@ ServerEvents.recipes(event => {
   addMaterialRecipes('pure_gold', false)
   
   addHotIngotProcessing('modern_industrialization:kanthal', 32)
-  addHotIngotProcessing('kubejs:nichrome', 128)
-  addHotIngotProcessing('modern_industrialization:titanium', 256)
-  addHotIngotProcessing('modern_industrialization:platinum', 256)
-  addHotIngotProcessing('kubejs:tpv_alloy', 256)
-  addHotIngotProcessing('modern_industrialization:chromium', 512)
-  addHotIngotProcessing('modern_industrialization:superconductor', 512)
-  //addHotIngotProcessing('modern_industrialization:iridium', 1024)
+  //addHotIngotProcessing('modern_industrialization:nichrome', 128)
+  addHotIngotProcessing('modern_industrialization:titanium', 512)
+  addHotIngotProcessing('modern_industrialization:platinum', 512)
+  //addHotIngotProcessing('modern_industrialization:tpv_alloy', 512)
+  addHotIngotProcessing('modern_industrialization:chromium', 2048)
+  addHotIngotProcessing('modern_industrialization:superconductor', 2048)
+  //addHotIngotProcessing('modern_industrialization:iridium', 8192)
 
   event.custom({
     "type": "modern_industrialization:blast_furnace",
-    "eu": 256,
+    "eu": 512,
     "duration": 400,
     "item_inputs": {
       "tag": `c:raw_materials/titanium`,

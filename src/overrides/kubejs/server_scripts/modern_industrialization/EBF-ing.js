@@ -1,9 +1,12 @@
 ServerEvents.recipes(event => {
   // Tiers
   const CUPRONICKEL = 32
-  const KANTHAL = 64
-  const NICHROME = 128
-  const TPV = 256
+  const KANTHAL = 128
+  const NICHROME = 512
+  const TPV = 2048
+  const HSS_G = 8192
+  const TANTALUM_CARBIDE = 16384
+  const CHAOS = 65536
 
   event.remove({ output: "modern_industrialization:monocrystalline_silicon" })
   event.custom({

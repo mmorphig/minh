@@ -496,7 +496,6 @@ def assembler_recipes(material, flags):
     plate_tag = f"c:plates/{material}"
     gear_tag = f"c:gears/{material}"
     rod_tag = f"c:rods/{material}"
-    cable_tag = f"c:cables/{material}"
 
     def assembler(inputs, outputs, eu=2, soldering_alloy=None):
         result = recipe(
@@ -690,7 +689,6 @@ def coil_recipes(material, flags):
     if not flags.get("coil") or not flags.get("cable"):
         return recipes
 
-    cable_tag = f"c:cables/{material}"
     cable_id = f"modern_industrialization:{material}_cable"
     coil_id = f"modern_industrialization:{material}_coil"
 
@@ -703,14 +701,12 @@ def coil_recipes(material, flags):
             "CCC",
         ],
         "key": {
-            "C": {
-                "tag": cable_tag,
-            },
+            "C": { "item": cable_id }
         },
         "result": {
             "id": coil_id,
             "count": 1,
-        },
+        }
     }
 
     recipes["coil_unpacker.json"] = {
@@ -722,7 +718,7 @@ def coil_recipes(material, flags):
         ],
         "item_outputs": [
             {"item": cable_id, "amount": 8},
-        ],
+        ]
     }
 
     return recipes
