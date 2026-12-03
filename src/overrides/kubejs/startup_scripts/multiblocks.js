@@ -331,10 +331,10 @@ MIMachineEvents.registerMachines(event => {
     "Thorium RTG",
     "thorium_rtg",
     shape,
-    16384,
+    8192,
     builder => builder.item(
       "modern_industrialization:thorium_ingot",
-      4194304
+      16777216
     ),
     "titanium",
     "thorium_rtg",

@@ -2,7 +2,7 @@ ServerEvents.recipes(event => {
   event.custom({
     "type": "modern_industrialization:high_energy_particle_irradiator",
     "duration": 20,
-    "eu": 4194304, // equivalent of 20 thorium ingots in the RTG (since it's per-tick)
+    "eu": 4194304, // equivalent of 5 thorium ingots in the RTG (since it's per-tick)
     "item_inputs": [
       {
         "amount": 1,
