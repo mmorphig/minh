@@ -89,7 +89,7 @@ Processing arrays should eventually be disabled with enough alternative multiblo
 
 Fixing that fluid slot issue with the particle accelerator.<br>
 Add checks to make sure sh files don't go into directories they shouldn't go into (happened before, needs proper fix).<br>
-GTMogs vein prospecting data does not stay on reload (issue with GTMogs).<br>
+GTMogs vein prospecting data does not stay on reload (issue with [GTCEu #4247](https://github.com/GregTechCEu/GregTech-Modern/issues/4247)).<br>
 GTMogs veins also don't properly hide in JourneyMap, which is not a problem with just it those two mods (and deps).<br>
 Fix "cannot get config value before config is loaded" on world join, right now do /reload on join to fully load all kubejs scripts properly.<br>
 
