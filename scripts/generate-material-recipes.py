@@ -427,7 +427,7 @@ def cable_recipes(material, flags):
     if not flags.get("wire") or not flags.get("cable"):
         return recipes
 
-    wire_tag = f"c:wires/{material}"
+    wire_id = f"modern_industrialization:{material}_wire"
     cable_id = f"modern_industrialization:{material}_cable"
 
     recipes["cable_crafting.json"] = {
@@ -443,7 +443,7 @@ def cable_recipes(material, flags):
                 "item": "modern_industrialization:rubber_sheet"
             },
             "W": {
-                "tag": wire_tag
+                "item": wire_id
             },
         },
         "result": {
@@ -457,7 +457,7 @@ def cable_recipes(material, flags):
         "eu": 8,
         "duration": 100,
         "item_inputs": [
-            {"tag": wire_tag, "amount": 3},
+            {"item": wire_id, "amount": 3},
         ],
         "fluid_inputs": [
             {
@@ -475,7 +475,7 @@ def cable_recipes(material, flags):
         "eu": 8,
         "duration": 100,
         "item_inputs": [
-            {"tag": wire_tag, "amount": 3},
+            {"item": wire_id, "amount": 3},
         ],
         "fluid_inputs": [
             {

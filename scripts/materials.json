@@ -866,7 +866,7 @@
     "tank": false,
     "fuel_rods": false,
     "drill": false,
-    "bolt": false,
+    "bolt": true,
     "rod": true,
     "plate" : true,
     "ingot" : true,
