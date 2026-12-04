@@ -414,9 +414,9 @@ def alloy_smelter_recipes(material, flags):
             9, "block", f"{material}_block"
         )
 
-    if flags.get("ingot") and flags.get("pipe_casing"):
-        recipes["pipe_casing.json"] = alloy_recipe(
-            11, "pipe_casing", f"{material}_pipe_casing"
+    if flags.get("ingot") and flags.get("casing_special"):
+        recipes["casing_special_alloy.json"] = alloy_recipe(
+            11, "casing_special", flags["casing_special"]
         )
 
     return recipes
@@ -726,17 +726,29 @@ def coil_recipes(material, flags):
 def crafting_recipes(material, flags):
     recipes = {}
 
-    def shaped(pattern, key, output, count=1):
-        return {
-            "type": "minecraft:crafting_shaped",
-            "category": "misc",
-            "key": key,
-            "pattern": pattern,
-            "result": {
-                "count": count,
-                "id": item(material, output),
-            },
-        }
+    def shaped(pattern, key, output="", count=1, custom_name=False):
+        if custom_name:
+            return {
+                "type": "minecraft:crafting_shaped",
+                "category": "misc",
+                "key": key,
+                "pattern": pattern,
+                "result": {
+                    "count": count,
+                    "id": f"{MI}:{output}",
+                }
+            }
+        else:
+            return {
+                "type": "minecraft:crafting_shaped",
+                "category": "misc",
+                "key": key,
+                "pattern": pattern,
+                "result": {
+                    "count": count,
+                    "id": item(material, output),
+                }
+            }
 
     if flags.get("tiny_dust") and flags.get("dust"):
         recipes["craft_dust_from_tiny_dust.json"] = {
@@ -861,6 +873,28 @@ def crafting_recipes(material, flags):
                 "b": {"tag": "c:barrels/wooden"},
             },
             "barrel",
+        )
+
+    if flags.get("plate") and flags.get("gear") and flags.get("casing_special"):
+        recipes["casing_special_crafting.json"] = shaped(
+            ["###", "#b#", "###"],
+            {
+                "#": {"tag": f"c:plates/{material}"},
+                "b": {"tag": f"c:gears/{material}"},
+            },
+            flags["casing_special"],
+            custom_name=True
+        )
+
+    if flags.get("curved_plate") and flags.get("casing_special") and flags.get("pipe_casing"):
+        recipes["casing_pipe_crafting.json"] = shaped(
+            ["# #", "#b#", "# #"],
+            {
+                "#": {"item": f"{MI}:{material}_curved_plate"},
+                "b": {"item": f"{MI}:{flags["casing_special"]}"},
+            },
+            flags["pipe_casing"],
+            custom_name=True
         )
 
     return recipes

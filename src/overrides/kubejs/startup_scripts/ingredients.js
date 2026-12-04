@@ -85,6 +85,11 @@ StartupEvents.registry('item', event => {
   event.create('nand_unit')
     .displayName('NAND Flash')
 
+  event.create('compute_array')
+    .displayName('GCA Chip')
+
+  event.create('simple_computation_card')
+
   event.create('scrap_trans', 'create:sequenced_assembly')
     .displayName('Trans Scrap')
 
@@ -241,6 +246,17 @@ StartupEvents.registry('fluid', event => {
       .stillTexture('kubejs:block/thin_fluid_still')
       .flowingTexture('kubejs:block/thin_fluid_flow')
     )
+  
+  event.create('warm_water')
+    .displayName('Warm Water')
+    .tint(0x3F76E4)
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+    )
+    .noBucket()
+    .noBlock()
 })
 
 const $Chemical = Java.loadClass('mekanism.api.chemical.Chemical')
@@ -313,6 +329,28 @@ StartupEvents.registry('block', event => {
     .tag('northstar:heavy_blocks')
     .tag('northstar:tier_1_heat_resistance')
     .tag('sable:super_heavy')
+
+  event.create('simple_compute_core')
+    .displayName('Simple Compute Core')
+    .property(BlockProperties.HORIZONTAL_FACING)
+    .defaultState(state => {
+      state.set(BlockProperties.HORIZONTAL_FACING, 'north')
+    })
+    .placementState(state => {
+      state.set(
+        BlockProperties.HORIZONTAL_FACING,
+        state.getHorizontalDirection().getOpposite().getName()
+      )
+    })
+    .fullBlock(true)
+    .soundType('metal')
+    .hardness(1)
+    .resistance(5)
+    .requiresTool(true)
+    .tag('minecraft:mineable/pickaxe')
+    .tag('minecraft:needs_stone_tool')
+    .tag('minecraft:incorrect_for_gold_tool')
+    .tag('minecraft:incorrect_for_wooden_tool')
   
   /*function machineHull(tier) {
     event.create(`${tier}_machine_hull`)

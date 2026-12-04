@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "modern_industrialization:block/insane_machine_hull",
+    "bottom": "modern_industrialization:block/insane_machine_hull",
+    "side": "modern_industrialization:block/insane_machine_hull",
+    "front": "modern_industrialization:block/machines/simple_computational_array/overlay_front_active"
+  }
+}

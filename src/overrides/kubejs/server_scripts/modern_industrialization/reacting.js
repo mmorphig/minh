@@ -90,6 +90,46 @@ ServerEvents.recipes(event => {
     "duration": 400,
     "item_inputs": [
       {
+        "item" : "modern_industrialization:silicon_wafer",
+        "amount": 1
+      },
+      {
+        "item" : "modern_industrialization:tantalum_carbide_wire",
+        "amount": 1
+      },
+      {
+        "tag" : "c:dusts/aluminum",
+        "amount": 1
+      }
+    ],
+    "fluid_inputs": [
+      {
+        "fluid" : "modern_industrialization:nitrogen",
+        "amount" : 350
+      },
+      {
+        "fluid" : "modern_industrialization:styrene_butadiene_rubber",
+        "amount" : 500
+      }
+    ],
+    "item_outputs": {
+      "item" : "kubejs:compute_array",
+      "amount": 2
+    },
+    "process_conditions": [
+      {
+        "type": "modern_industrialization:custom",
+        "custom_id": "cleanroom"
+      }
+    ]
+  }).id("kubejs:gca_reactor")
+
+  event.custom({
+    "type": "modern_industrialization:chemical_reactor",
+    "eu": 12,
+    "duration": 400,
+    "item_inputs": [
+      {
         "item" : "modern_industrialization:aluminum_plate",
         "amount": 8
       },

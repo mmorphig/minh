@@ -500,6 +500,28 @@ ServerEvents.recipes(event => {
     D: 'modern_industrialization:highly_advanced_machine_hull'
   })
 
+  event.shaped("modern_industrialization:simple_computational_array", [
+    'ABA',
+    'CDC',
+    'ABA'
+  ], {
+    A: 'kubejs:simple_computation_card',
+    B: 'modern_industrialization:processing_unit',
+    C: 'modern_industrialization:cooling_cell',
+    D: 'modern_industrialization:insane_machine_hull'
+  })
+
+  event.shaped("kubejs:simple_compute_core", [
+    'ABA',
+    'CDC',
+    'ABA'
+  ], {
+    A: 'kubejs:simple_computation_card',
+    B: 'modern_industrialization:processing_unit',
+    C: 'modern_industrialization:cooling_cell',
+    D: 'modern_industrialization:solid_tantalum_carbide_machine_casing'
+  })
+
   // pointblank
   event.remove({ mod: "pointblank" })
   event.shapeless('pointblank:guninternals', [

@@ -211,6 +211,10 @@ def generate_material(name, config):
         )
         lines.append(f"      .specialCasing{title_case(casing_name), casing_name}")
 
+    casing_pipe = config.get("pipe_casing", False)
+    if casing_pipe:
+        lines.append(f"      .pipeCasing(8.0)")
+
     lines.extend([
         "    }",
         "  );",

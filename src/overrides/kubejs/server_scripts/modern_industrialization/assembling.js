@@ -136,6 +136,48 @@ ServerEvents.recipes(event => {
     "eu": 8,
     "item_inputs": [
       {
+        "amount": 4,
+        "item": "modern_industrialization:digital_circuit"
+      },
+      {
+        "amount": 1,
+        "item": "modern_industrialization:random_access_memory"
+      },
+      {
+        "amount": 1,
+        "item": "modern_industrialization:memory_management_unit"
+      },
+      {
+        "amount": 4,
+        "item": "kubejs:compute_array"
+      }
+    ],
+    "fluid_inputs": [
+      {
+        "amount": 250,
+        "fluid": "kubejs:pirahna_solution"
+      }
+    ],
+    "item_outputs": [
+      {
+        "amount": 1,
+        "item": "kubejs:simple_computation_card"
+      }
+    ],
+    "process_conditions": [
+      {
+        "type": "modern_industrialization:custom",
+        "custom_id": "cleanroom"
+      }
+    ]
+  }).id("kubejs:simple_computation_card_assembler")
+
+  event.custom({
+    "type": "modern_industrialization:assembler",
+    "duration": 200,
+    "eu": 8,
+    "item_inputs": [
+      {
         "amount": 12,
         "item": "mekanism:elite_control_circuit"
       },

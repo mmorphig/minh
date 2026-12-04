@@ -402,3 +402,61 @@ MIMachineEvents.registerMachines(event => {
 })
 
 //#endregion
+
+//#region Simple Computational Array
+
+let SIMPLE_COMPUTATIONAL_ARRAY
+
+MIMachineEvents.registerRecipeTypes(event => {
+  SIMPLE_COMPUTATIONAL_ARRAY = event.register('simple_computational_array')
+    .withItemInputs()
+    .withItemOutputs()
+    .withFluidInputs()
+    .withFluidOutputs()
+})
+
+MIMachineEvents.registerMachines(event => {
+  const hatches = event.hatchOf(
+    "item_input",
+    "item_output",
+    "fluid_input",
+    "fluid_output",
+    "energy_input"
+  )
+
+  const compute = event.memberOfBlock(
+    "kubejs:simple_compute_core"
+  )
+
+  const casing = event.memberOfBlock(
+    "modern_industrialization:tantalum_carbide_machine_casing_pipe"
+  )
+
+  const shape = event.layeredShape('inv', [
+    ['HH', 'AA', 'HH'],
+    ['CC', '#C', 'CC']
+  ])
+    .key("H", casing, hatches)
+    .key("A", casing, null)
+    .key("C", compute, null)
+    .build()
+
+  event.simpleElectricCraftingMultiBlock(
+    'Simple Computational Array',
+    'simple_computational_array',
+    SIMPLE_COMPUTATIONAL_ARRAY,
+    shape,
+    event.progressBar(77, 33, 'arrow'),
+    slots => slots.addSlot(46, 27),
+    slots => slots.addSlot(102, 27),
+    slots => slots.addSlot(46, 47),
+    slots => slots.addSlot(102, 47),
+    'inv',
+    'simple_computational_array',
+    true,
+    false,
+    false
+  )
+})
+
+//#endregion
