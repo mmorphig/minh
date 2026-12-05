@@ -318,6 +318,10 @@ ServerEvents.recipes(event => {
     "mekanism:ingot_refined_obsidian", "mekanism:alloy_reinforced"
   )
 
+  event.replaceInput({ output: 'mekanism:chemical_washer' },
+    Ingredient.of("#c:circuits/ultimate"), Ingredient.of("#c:circuits/elite")
+  )
+
   event.replaceInput({ output: 'mekanism:chemical_dissolution_chamber' },
     Ingredient.of("#c:circuits/ultimate"), Ingredient.of("#c:circuits/elite")
   )
@@ -554,6 +558,27 @@ ServerEvents.recipes(event => {
   ], {
     A: 'modern_industrialization:naquadah_alloy_plate',
     B: 'modern_industrialization:insane_machine_hull'
+  })
+
+  event.shaped("modern_industrialization:neutron_irradiator", [
+    'ADA',
+    'CBC',
+    'AAA'
+  ], {
+    A: 'modern_industrialization:nuclear_alloy_plate',
+    B: 'modern_industrialization:insane_machine_hull',
+    C: 'kubejs:neutron_emitter',
+    D: 'modern_industrialization:nuclear_alloy_machine_casing_pipe'
+  })
+
+  event.shaped("kubejs:neutron_emitter", [
+    'CAC',
+    'CBC',
+    'CAC'
+  ], {
+    A: 'modern_industrialization:nuclear_alloy_plate',
+    B: 'modern_industrialization:insane_machine_casing',
+    C: 'modern_industrialization:plutonium_ingot'
   })
 
   // pointblank

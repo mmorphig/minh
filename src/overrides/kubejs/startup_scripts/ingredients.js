@@ -257,6 +257,17 @@ StartupEvents.registry('fluid', event => {
     )
     .noBucket()
     .noBlock()
+  
+  event.create('molybdenum')
+    .displayName('MOlybdenum')
+    .tint(0x326F78)
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+    )
+    .noBucket()
+    .noBlock()
 })
 
 const $Chemical = Java.loadClass('mekanism.api.chemical.Chemical')

@@ -112,7 +112,7 @@
 				type: "item"
 			}]
 			x: -1.5d
-			y: 0.0d
+			y: 1.5d
 		}
 		{
 			dependencies: ["45695BF662132BA3"]
@@ -123,7 +123,7 @@
 				type: "item"
 			}]
 			x: -1.5d
-			y: 1.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["79CB001B4E01DEB9"]
@@ -134,7 +134,7 @@
 				type: "item"
 			}]
 			x: 0.0d
-			y: 1.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["714E2395834DA715"]
@@ -252,7 +252,7 @@
 				}
 			]
 			x: -1.5d
-			y: -1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["34A618640765982F"]
@@ -270,17 +270,20 @@
 				}
 			]
 			x: 0.0d
-			y: -1.5d
+			y: 0.0d
 		}
 		{
-			dependencies: ["45695BF662132BA3"]
+			dependencies: [
+				"45695BF662132BA3"
+				"15B07CD8F643AF35"
+			]
 			id: "29730AE991212BD1"
 			tasks: [{
 				id: "2F0E1D1AAAC9D8AA"
 				item: { count: 1, id: "aeinfinitybooster:infinity_card" }
 				type: "item"
 			}]
-			x: -3.0d
+			x: -4.5d
 			y: 1.5d
 		}
 		{
@@ -303,7 +306,7 @@
 				type: "item"
 			}]
 			x: -1.5d
-			y: -3.0d
+			y: -1.5d
 		}
 		{
 			id: "54C6B74617ABD19F"
@@ -325,7 +328,7 @@
 				type: "item"
 			}]
 			x: -9.5d
-			y: -1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["55CE26ACD410D0A5"]
@@ -335,8 +338,8 @@
 				item: { count: 1, id: "minecraft:nether_star" }
 				type: "item"
 			}]
-			x: -9.5d
-			y: 0.5d
+			x: -7.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["45695BF662132BA3"]
@@ -346,8 +349,8 @@
 				item: { count: 1, id: "expression_industry:netherite_reinforced_glass" }
 				type: "item"
 			}]
-			x: -4.5d
-			y: 1.5d
+			x: -3.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["15B07CD8F643AF35"]
@@ -357,8 +360,8 @@
 				item: { count: 1, id: "constructionstick:template_unbreakable" }
 				type: "item"
 			}]
-			x: -9.5d
-			y: 2.0d
+			x: -7.5d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7929745B9791BEA8"]
@@ -380,9 +383,10 @@
 				type: "item"
 			}]
 			x: -1.5d
-			y: 3.0d
+			y: 4.5d
 		}
 		{
+			dependencies: ["53C0172EE99354DD"]
 			id: "1953EF83D59F29AF"
 			tasks: [{
 				id: "6ECEC8BFE7545F5C"
@@ -390,6 +394,31 @@
 				type: "item"
 			}]
 			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: [
+				"2B4436FA08698F7B"
+				"7F4101B9BE38558B"
+			]
+			id: "53C0172EE99354DD"
+			tasks: [{
+				id: "7FC553F76CD5515B"
+				item: { count: 1, id: "modern_industrialization:hss_g_ingot" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["7929745B9791BEA8"]
+			id: "7F4101B9BE38558B"
+			tasks: [{
+				id: "1E5871C2AC960861"
+				item: { count: 1, id: "mekanism:chemical_washer" }
+				type: "item"
+			}]
+			x: -1.5d
 			y: -3.0d
 		}
 	]

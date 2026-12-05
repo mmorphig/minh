@@ -90,7 +90,7 @@ ServerEvents.recipes(event => {
 
   //tantalite no smelting (tantalum)
   event.recipes.modern_industrialization.centrifuge(4, 300)
-    .itemIn(`${MI}cassiterite_dust`)
+    .itemIn(`${MI}tantalite_dust`)
     .itemOut(`${MI}iron_dust`)
     .itemOut(`${MI}manganese_dust`)
     .itemOut(`2x ${MI}tantalum_dust`)

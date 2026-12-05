@@ -44,4 +44,25 @@ ServerEvents.recipes(event => {
       }
     }
   })
+
+  event.custom({
+    'type': 'mekanism:reaction',
+    'duration': 1000,
+    'energy_required': 4000,
+    'chemical_input': {
+      'amount': 200,
+      'chemical': 'moremekanismprocessing:clean_cobalt'
+    },
+    'fluid_input': {
+      'amount': 200,
+      'fluid': 'kubejs:molybdenum'
+    },
+    'item_input': {
+      'item': 'modern_industrialization:steel_dust'
+    },
+    'item_output': {
+      'count': 1,
+      'id': 'modern_industrialization:hss_g_dust'
+    }
+  })
 })

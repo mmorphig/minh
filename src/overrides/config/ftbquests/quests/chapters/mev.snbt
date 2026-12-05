@@ -19,7 +19,7 @@
 				item: { count: 1, id: "modern_industrialization:nuclear_alloy_plate" }
 				type: "item"
 			}]
-			x: -0.5d
+			x: -2.5d
 			y: -1.5d
 		}
 		{
@@ -30,7 +30,7 @@
 				item: { count: 1, id: "modern_industrialization:beryllium_plate" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: -4.0d
 			y: -1.5d
 		}
 		{
@@ -41,8 +41,8 @@
 				item: { count: 1, id: "mekanism:pellet_plutonium" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: 0.0d
+			x: 2.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["74BEC5038C69E628"]
@@ -52,22 +52,19 @@
 				item: { count: 1, id: "mekanism:pellet_polonium" }
 				type: "item"
 			}]
-			x: 4.0d
-			y: -3.0d
+			x: 2.0d
+			y: -4.5d
 		}
 		{
-			dependencies: [
-				"138B01923958E2E5"
-				"0C683E7274C374AB"
-			]
+			dependencies: ["138B01923958E2E5"]
 			id: "6D131C12B66D749B"
 			tasks: [{
 				id: "311840C86A66429A"
 				item: { count: 1, id: "modern_industrialization:nuclear_reactor" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: 0.0d
+			x: -1.0d
+			y: -1.5d
 		}
 		{
 			dependencies: ["7383F7D023B0CF23"]
@@ -77,7 +74,7 @@
 				item: { count: 1, id: "mekanism:chemical_crystallizer" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -5.5d
 			y: -1.5d
 		}
 		{
@@ -87,18 +84,8 @@
 				item: { count: 1, id: "mekanism:fluorite_gem" }
 				type: "item"
 			}]
-			x: -5.5d
+			x: -7.0d
 			y: -1.5d
-		}
-		{
-			id: "0C683E7274C374AB"
-			tasks: [{
-				id: "153FA42FAD409953"
-				item: { count: 1, id: "modern_industrialization:uranium_235_dust" }
-				type: "item"
-			}]
-			x: -1.0d
-			y: 0.0d
 		}
 		{
 			dependencies: ["6D131C12B66D749B"]
@@ -108,8 +95,8 @@
 				item: { count: 1, id: "modern_industrialization:plutonium_dust" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 0.0d
+			x: 0.5d
+			y: -1.5d
 		}
 		{
 			dependencies: ["24DAF8BF0343BCED"]
@@ -119,8 +106,8 @@
 				item: { count: 1, id: "yet_another_industrialization:demon_core" }
 				type: "item"
 			}]
-			x: 2.5d
-			y: 1.5d
+			x: 0.5d
+			y: 0.5d
 		}
 		{
 			dependencies: ["24DAF8BF0343BCED"]
@@ -131,7 +118,7 @@
 				type: "item"
 			}]
 			x: 1.5d
-			y: 1.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6D131C12B66D749B"]
@@ -141,18 +128,21 @@
 				item: { count: 1, id: "modern_industrialization:breeder_uranium_238_fuel_rod_depleted" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: 1.5d
+			x: -1.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["373EB215CF4F31BC"]
+			dependencies: [
+				"373EB215CF4F31BC"
+				"03181E2A0F9D861F"
+			]
 			id: "676C1302BA8BCE50"
 			tasks: [{
 				id: "2D245353E5EA9A2A"
 				item: { count: 1, id: "modern_industrialization:insane_machine_hull" }
 				type: "item"
 			}]
-			x: -4.0d
+			x: -2.0d
 			y: -3.0d
 		}
 		{
@@ -163,8 +153,8 @@
 				item: { count: 1, id: "modern_industrialization:tantalum_carbide_coil" }
 				type: "item"
 			}]
-			x: -2.5d
-			y: -3.0d
+			x: -4.0d
+			y: -6.0d
 		}
 		{
 			id: "6A13532E14164A72"
@@ -184,8 +174,8 @@
 				item: { count: 1, id: "modern_industrialization:tantalum_carbide_wire" }
 				type: "item"
 			}]
-			x: -4.0d
-			y: -4.5d
+			x: -5.5d
+			y: -6.0d
 		}
 		{
 			dependencies: ["2F0CC283555CC4A3"]
@@ -220,7 +210,7 @@
 				item: { count: 1, id: "kubejs:simple_computation_card" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -2.5d
 			y: -4.5d
 		}
 		{
@@ -231,7 +221,7 @@
 				item: { count: 1, id: "kubejs:compute_array" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: -4.0d
 			y: -4.5d
 		}
 		{
@@ -242,11 +232,14 @@
 				item: { count: 1, id: "yet_another_industrialization:ai_slop" }
 				type: "item"
 			}]
-			x: 0.5d
+			x: -1.0d
 			y: -6.0d
 		}
 		{
-			dependencies: ["03181E2A0F9D861F"]
+			dependencies: [
+				"03181E2A0F9D861F"
+				"676C1302BA8BCE50"
+			]
 			id: "745F2E9334DCB89B"
 			tasks: [{
 				id: "1D32ECB4B7C1A53A"
@@ -254,23 +247,23 @@
 				type: "item"
 			}]
 			x: -1.0d
-			y: -6.0d
+			y: -4.5d
 		}
 		{
-			dependencies: ["69CA6FB4F8F085D0"]
 			id: "72211906D4F8B175"
 			tasks: [{
 				id: "7AC9A2034E645999"
 				item: { count: 1, id: "modern_industrialization:bismuth_ingot" }
 				type: "item"
 			}]
-			x: -0.5d
-			y: -3.0d
+			x: 0.5d
+			y: -6.0d
 		}
 		{
 			dependencies: [
 				"138B01923958E2E5"
 				"24DAF8BF0343BCED"
+				"676C1302BA8BCE50"
 			]
 			id: "21861B1C4611CF45"
 			tasks: [{
@@ -278,8 +271,8 @@
 				item: { count: 1, id: "modern_industrialization:neutron_irradiator" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -1.5d
+			x: 0.5d
+			y: -3.0d
 		}
 		{
 			dependencies: [
@@ -292,8 +285,8 @@
 				item: { count: 1, id: "modern_industrialization:polonium_ingot" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -3.0d
+			x: 0.5d
+			y: -4.5d
 		}
 		{
 			dependencies: [
@@ -306,7 +299,7 @@
 				item: { count: 1, id: "modern_industrialization:insane_machine_casing" }
 				type: "item"
 			}]
-			x: -5.5d
+			x: -4.0d
 			y: -3.0d
 		}
 	]
