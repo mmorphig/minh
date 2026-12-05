@@ -150,8 +150,8 @@
 			dependencies: ["3827822C6B804741"]
 			id: "248B2880F391D71B"
 			tasks: [{
-				id: "1818262E1D216391"
-				item: { count: 1, id: "kubejs:nichrome_ingot" }
+				id: "7F18E10AFA2ECB59"
+				item: { count: 1, id: "modern_industrialization:nichrome_ingot" }
 				type: "item"
 			}]
 			x: -5.0d
@@ -278,8 +278,8 @@
 			dependencies: ["248B2880F391D71B"]
 			id: "6624EB63C94834C3"
 			tasks: [{
-				id: "71B59BEB2CF03696"
-				item: { count: 1, id: "kubejs:nichrome_coil" }
+				id: "0CE5255ABC617ED8"
+				item: { count: 1, id: "modern_industrialization:nichrome_coil" }
 				type: "item"
 			}]
 			x: 7.0d

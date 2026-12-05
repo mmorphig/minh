@@ -18,7 +18,7 @@
 				item: { count: 1, id: "dimdoors:item_ag_dim_dimdoors_gold_door" }
 				type: "item"
 			}]
-			x: -1.5d
+			x: 1.5d
 			y: 0.0d
 		}
 		{
@@ -28,7 +28,7 @@
 				item: { count: 1, id: "dimdoors:item_ag_dim_dimdoors_quartz_door" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: 3.0d
 			y: 0.0d
 		}
 		{
@@ -38,7 +38,7 @@
 				item: { count: 1, id: "dimdoors:item_ag_dim_minecraft_iron_door" }
 				type: "item"
 			}]
-			x: 1.5d
+			x: 4.5d
 			y: 0.0d
 		}
 		{
@@ -64,24 +64,48 @@
 			y: -1.5d
 		}
 		{
+			dependencies: ["6681743348211A0B"]
 			id: "6C7BCC63848D2297"
 			tasks: [{
 				id: "7E56319697F83FF4"
 				item: { count: 1, id: "modern_industrialization:particle_accelerator" }
 				type: "item"
 			}]
-			x: 0.0d
-			y: -1.5d
+			x: 3.0d
+			y: -3.0d
 		}
 		{
+			dependencies: ["2580B8D3B7B34544"]
 			id: "6681743348211A0B"
 			tasks: [{
-				id: "2FFACAB64A4617AE"
-				item: { count: 1, id: "kubejs:ultimate_machine_hull" }
+				id: "0D4BAE48D59E7681"
+				item: { count: 1, id: "modern_industrialization:ultimate_machine_hull" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: -1.5d
+			x: 1.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["7DDBBEF0BEAB1463"]
+			id: "3C41650780528D71"
+			tasks: [{
+				id: "45BC28BD1A724787"
+				item: { count: 1, id: "sgjourney:raw_naquadria" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["6681743348211A0B"]
+			id: "7DDBBEF0BEAB1463"
+			tasks: [{
+				id: "7154428FA4E4F8CB"
+				item: { count: 1, id: "modern_industrialization:high_energy_particle_irradiator" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -4.5d
 		}
 	]
 }

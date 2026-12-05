@@ -144,8 +144,8 @@
 		{
 			id: "28E7D40C60C214F8"
 			tasks: [{
-				id: "1F3EA9547B0FB6E2"
-				item: { count: 1, id: "kubejs:mega_ultimate_machine_hull" }
+				id: "4B4F0C9139AA8AE2"
+				item: { count: 1, id: "modern_industrialization:mega_ultimate_machine_hull" }
 				type: "item"
 			}]
 			x: 1.0d

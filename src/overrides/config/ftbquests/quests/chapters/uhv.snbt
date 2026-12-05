@@ -159,14 +159,40 @@
 			y: -1.5d
 		}
 		{
+			dependencies: ["4671A1068D25B90F"]
 			id: "28A9CF56DF85A22A"
 			tasks: [{
-				id: "3A889E0AA2DAE93F"
-				item: { count: 1, id: "kubejs:highly_ultimate_machine_hull" }
+				id: "66C5E2F96AC9FAA3"
+				item: { count: 1, id: "modern_industrialization:highly_ultimate_machine_hull" }
 				type: "item"
 			}]
-			x: -3.0d
-			y: -4.5d
+			x: 4.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["28A9CF56DF85A22A"]
+			id: "64A02E1CAEC5D311"
+			tasks: [{
+				id: "46E91AF809927468"
+				item: { count: 1, id: "modern_industrialization:hyperdrive" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["64A02E1CAEC5D311"]
+			id: "7879618A32FE9143"
+			tasks: [{
+				dimension: "sgjourney:abydos"
+				icon: {
+					id: "sgjourney:golden_idol"
+				}
+				id: "7AE0F729542F3AF4"
+				type: "dimension"
+			}]
+			x: 7.5d
+			y: -4.0d
 		}
 	]
 }

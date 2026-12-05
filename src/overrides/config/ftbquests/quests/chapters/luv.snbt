@@ -90,18 +90,15 @@
 			y: 0.5d
 		}
 		{
-			dependencies: [
-				"531FDAD283D906E0"
-				"5FC1DE7E15F9638A"
-			]
+			dependencies: ["531FDAD283D906E0"]
 			id: "3B9AC24D0F912CFE"
 			tasks: [{
 				id: "61E156552032DD4F"
 				item: { count: 1, id: "modern_industrialization:quantum_machine_hull" }
 				type: "item"
 			}]
-			x: 5.5d
-			y: -1.0d
+			x: 8.0d
+			y: -2.5d
 		}
 		{
 			dependencies: ["531FDAD283D906E0"]
@@ -126,7 +123,10 @@
 			y: 0.5d
 		}
 		{
-			dependencies: ["5FC1DE7E15F9638A"]
+			dependencies: [
+				"5FC1DE7E15F9638A"
+				"22A84D4BB4896FA5"
+			]
 			id: "19C468CE3881C32E"
 			tasks: [{
 				id: "35B45283CF9C39A5"
@@ -139,7 +139,7 @@
 		{
 			dependencies: [
 				"19C468CE3881C32E"
-				"3B9AC24D0F912CFE"
+				"3686197E7F53715D"
 			]
 			id: "53A56537A9600E54"
 			tasks: [{
@@ -164,11 +164,52 @@
 		{
 			id: "3686197E7F53715D"
 			tasks: [{
-				id: "50FF2A82F77D4575"
-				item: { count: 1, id: "kubejs:mega_machine_hull" }
+				id: "390ADAD67D7B44EC"
+				item: { count: 1, id: "modern_industrialization:mega_machine_hull" }
 				type: "item"
 			}]
-			x: 7.0d
+			x: 5.5d
+			y: 2.0d
+		}
+		{
+			id: "74DF4B499922F408"
+			tasks: [{
+				id: "1E03744035854E07"
+				item: { count: 1, id: "modern_industrialization:promethium_ingot" }
+				type: "item"
+			}]
+			x: 10.0d
+			y: -4.0d
+		}
+		{
+			id: "60386B43256E478A"
+			tasks: [{
+				id: "160BC760FD819E80"
+				item: { count: 1, id: "modern_industrialization:chaos_coil" }
+				type: "item"
+			}]
+			x: 11.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["53594DDF00F4CB72"]
+			id: "22A84D4BB4896FA5"
+			tasks: [{
+				id: "2CF6E507CC00C663"
+				item: { count: 1, id: "modern_industrialization:plasma_handling_iridium_machine_casing" }
+				type: "item"
+			}]
+			x: 5.5d
+			y: -1.0d
+		}
+		{
+			id: "66E9E59927B74F70"
+			tasks: [{
+				id: "047C6EC8707C6BA0"
+				item: { count: 1, id: "modern_industrialization:plasma_turbine" }
+				type: "item"
+			}]
+			x: 8.5d
 			y: -1.0d
 		}
 	]

@@ -230,7 +230,7 @@
 				item: { count: 1, id: "kubejs:nand_unit" }
 				type: "item"
 			}]
-			x: -2.5d
+			x: -3.0d
 			y: -4.5d
 		}
 		{
@@ -253,7 +253,7 @@
 					type: "item"
 				}
 			]
-			x: -2.5d
+			x: -3.0d
 			y: -3.0d
 		}
 		{
@@ -274,8 +274,8 @@
 			]
 			id: "24E947FC7CCC301B"
 			tasks: [{
-				id: "6948CCF34CA6E6A9"
-				item: { components: { "ftbquests:missing_item": "industrialization_overdrive:multi_processing_array" }, count: 1, id: "ftbquests:missing_item" }
+				id: "732A26DB4385E207"
+				item: { count: 1, id: "industrialization_overdrive:multi_processing_array" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -318,7 +318,7 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
+			x: -4.5d
 			y: -3.0d
 		}
 		{
@@ -330,7 +330,7 @@
 				type: "item"
 			}]
 			x: -5.0d
-			y: -4.5d
+			y: -5.0d
 		}
 		{
 			id: "4E3E38D9F54F0E87"
@@ -412,7 +412,7 @@
 				item: { count: 1, id: "moreburners:heat_upgrade" }
 				type: "item"
 			}]
-			x: 0.5d
+			x: 3.5d
 			y: -9.5d
 		}
 		{

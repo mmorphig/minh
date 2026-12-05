@@ -382,5 +382,15 @@
 			x: -1.5d
 			y: 3.0d
 		}
+		{
+			id: "1953EF83D59F29AF"
+			tasks: [{
+				id: "6ECEC8BFE7545F5C"
+				item: { count: 1, id: "modern_industrialization:hss_g_coil" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.5d
+		}
 	]
 }

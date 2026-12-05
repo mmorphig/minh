@@ -12,16 +12,6 @@
 	quest_links: [ ]
 	quests: [
 		{
-			id: "74DF4B499922F408"
-			tasks: [{
-				id: "1E03744035854E07"
-				item: { count: 1, id: "modern_industrialization:promethium_ingot" }
-				type: "item"
-			}]
-			x: 0.0d
-			y: 0.0d
-		}
-		{
 			dependencies: ["3403240439933740"]
 			id: "73E086C62CC8E2FE"
 			tasks: [{
@@ -29,8 +19,8 @@
 				item: { count: 1, id: "avaritia:neutron_ingot" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 0.0d
+			x: -1.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["30572742A3FFBB40"]
@@ -40,8 +30,8 @@
 				item: { count: 1, id: "avaritia:neutron_collector" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: -1.5d
+			x: -1.5d
+			y: -5.5d
 		}
 		{
 			dependencies: ["73E086C62CC8E2FE"]
@@ -51,8 +41,8 @@
 				item: { count: 1, id: "ae2lt:firmament_conversion_core" }
 				type: "item"
 			}]
-			x: 3.0d
-			y: 0.0d
+			x: 0.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["5E5D087784D68E0E"]
@@ -62,8 +52,8 @@
 				item: { count: 1, id: "ae2lt:firmament_essence" }
 				type: "item"
 			}]
-			x: 4.5d
-			y: 0.0d
+			x: 1.5d
+			y: -4.0d
 		}
 		{
 			dependencies: ["1770EE725FBF0848"]
@@ -73,8 +63,8 @@
 				item: { count: 1, id: "ae2lt:firmament_superconducting_wire" }
 				type: "item"
 			}]
-			x: 6.0d
-			y: 0.0d
+			x: 1.5d
+			y: -2.5d
 		}
 		{
 			id: "30572742A3FFBB40"
@@ -83,8 +73,8 @@
 				item: { count: 1, id: "extendedcrafting:ultimate_table" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: -3.0d
+			x: -1.5d
+			y: -7.0d
 		}
 		{
 			dependencies: ["30572742A3FFBB40"]
@@ -94,8 +84,8 @@
 				item: { count: 1, id: "extendedmolecularassembler:ultimate_me_crafting_provider" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: -4.5d
+			x: -1.5d
+			y: -8.5d
 		}
 		{
 			dependencies: ["73E086C62CC8E2FE"]
@@ -105,18 +95,290 @@
 				item: { count: 1, id: "extendedcrafting:compressor" }
 				type: "item"
 			}]
-			x: 1.5d
-			y: 1.5d
+			x: 0.0d
+			y: -5.5d
 		}
 		{
 			id: "565EF94520506B34"
 			tasks: [{
-				id: "617DD3526CACE7E5"
-				item: { count: 1, id: "kubejs:insanely_ultimate_machine_hull" }
+				id: "64DCD7E8162AB2FA"
+				item: { count: 1, id: "modern_industrialization:insanely_ultimate_machine_hull" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["1B484349B459BF79"]
+			id: "35D9DEF9F581D742"
+			tasks: [{
+				id: "3006B5C161CFFC5B"
+				item: { count: 1, id: "sgjourney:classic_stargate_base_block" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["09E8E9716FD57D6A"]
+			id: "1B484349B459BF79"
+			tasks: [{
+				id: "7228645AE4DEE9AD"
+				item: { count: 1, id: "sgjourney:classic_stargate_ring_block" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["1B484349B459BF79"]
+			id: "5E69D6BFF19B9372"
+			tasks: [{
+				id: "405AFC9782B44FE2"
+				item: { count: 1, id: "sgjourney:classic_stargate_chevron_block" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["41F60AC5526455EA"]
+			id: "3D39170518412024"
+			tasks: [{
+				id: "05316DC291AABFD5"
+				item: { count: 1, id: "sgjourney:control_crystal" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"3D39170518412024"
+				"43B7CADF991C3789"
+			]
+			id: "410C1F85B31DC34A"
+			tasks: [{
+				id: "7088795BE6DD2582"
+				item: { count: 1, id: "sgjourney:advanced_control_crystal" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["41F60AC5526455EA"]
+			id: "43B7CADF991C3789"
+			tasks: [{
+				id: "77E4872E3E946195"
+				item: { count: 1, id: "sgjourney:advanced_crystal_base" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"06A2BC7BF05660EB"
+				"43B7CADF991C3789"
+			]
+			id: "3AA0992C55D4F5F7"
+			tasks: [{
+				id: "2FB782222B683740"
+				item: { count: 1, id: "sgjourney:advanced_memory_crystal" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"7DD64C00175C8B4E"
+				"43B7CADF991C3789"
+			]
+			id: "673FE4FBA5779FF2"
+			tasks: [{
+				id: "15F7EEAF83CF4002"
+				item: { count: 1, id: "sgjourney:advanced_materialization_crystal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"591684156E33092B"
+				"43B7CADF991C3789"
+			]
+			id: "6F3D347115FD6AC0"
+			tasks: [{
+				id: "2F05A09E5BB148C9"
+				item: { count: 1, id: "sgjourney:advanced_energy_crystal" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"246352BE0F4E061F"
+				"43B7CADF991C3789"
+			]
+			id: "1B4D1BBEE124B789"
+			tasks: [{
+				id: "338B369FB786593F"
+				item: { count: 1, id: "sgjourney:advanced_transfer_crystal" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"53680832448FEBFE"
+				"43B7CADF991C3789"
+			]
+			id: "0DD184C075930A61"
+			tasks: [{
+				id: "6D20058FBEA9C575"
+				item: { count: 1, id: "sgjourney:advanced_communication_crystal" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -5.5d
+		}
+		{
+			dependencies: ["41F60AC5526455EA"]
+			id: "06A2BC7BF05660EB"
+			tasks: [{
+				id: "2E78E1FDAF21C84F"
+				item: { count: 1, id: "sgjourney:memory_crystal" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["41F60AC5526455EA"]
+			id: "7DD64C00175C8B4E"
+			tasks: [{
+				id: "5FB31E0B0B93405F"
+				item: { count: 1, id: "sgjourney:materialization_crystal" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["41F60AC5526455EA"]
+			id: "591684156E33092B"
+			tasks: [{
+				id: "384EC0C982BD05A5"
+				item: { count: 1, id: "sgjourney:energy_crystal" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["41F60AC5526455EA"]
+			id: "53680832448FEBFE"
+			tasks: [{
+				id: "21F64C35552090EB"
+				item: { count: 1, id: "sgjourney:communication_crystal" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["41F60AC5526455EA"]
+			id: "246352BE0F4E061F"
+			tasks: [{
+				id: "4A57E28FE3288F2E"
+				item: { count: 1, id: "sgjourney:transfer_crystal" }
+				type: "item"
+			}]
+			x: 9.0d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"410C1F85B31DC34A"
+				"0DD184C075930A61"
+			]
+			id: "2C3B426F067CBACB"
+			tasks: [{
+				id: "5AD532EDAE9A3E4E"
+				item: { count: 1, id: "sgjourney:pda" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: -4.0d
+		}
+		{
+			id: "41F60AC5526455EA"
+			tasks: [{
+				id: "77AB90E507DDF89D"
+				item: { count: 1, id: "sgjourney:crystal_base" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["41F60AC5526455EA"]
+			id: "201B97D9FCE7D35D"
+			tasks: [{
+				id: "11571173D80B92EB"
+				item: { count: 1, id: "sgjourney:crystal_adapter" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["201B97D9FCE7D35D"]
+			id: "50179B11A889EFB7"
+			tasks: [{
+				id: "3E430BA60AEEBBA2"
+				item: { count: 1, id: "sgjourney:pocket_crystal_computer" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["0DD184C075930A61"]
+			id: "67B124D4D796319A"
+			tasks: [{
+				id: "07BE710FEED0CA82"
+				item: { count: 1, id: "sgjourney:gdo" }
+				type: "item"
+			}]
+			x: 13.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["410C1F85B31DC34A"]
+			id: "592CF97FE82577F2"
+			tasks: [{
+				id: "076766D9D9E4601F"
+				item: { count: 1, id: "sgjourney:large_control_crystal" }
+				type: "item"
+			}]
+			x: 10.5d
+			y: -4.0d
+		}
+		{
+			id: "154FE1303E4041E9"
+			tasks: [{
+				id: "643637887BE6F792"
+				item: { count: 1, id: "sgjourney:trinium_iris" }
 				type: "item"
 			}]
 			x: 0.0d
-			y: -3.0d
+			y: -1.0d
 		}
 	]
 }

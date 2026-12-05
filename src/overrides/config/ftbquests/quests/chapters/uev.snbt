@@ -12,6 +12,7 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: ["5CF6F93F5335FDEF"]
 			id: "0A2A16582FF9F633"
 			tasks: [
 				{
@@ -80,7 +81,7 @@
 					type: "item"
 				}
 			]
-			x: 2.5d
+			x: 1.5d
 			y: -0.5d
 		}
 		{
@@ -106,13 +107,14 @@
 			y: 1.0d
 		}
 		{
+			dependencies: ["5CF6F93F5335FDEF"]
 			id: "6C82EFEBC6D4A29C"
 			tasks: [{
 				id: "655B63648479E483"
 				item: { count: 1, id: "modern_industrialization:supercollider" }
 				type: "item"
 			}]
-			x: 0.0d
+			x: -1.5d
 			y: -0.5d
 		}
 		{
@@ -140,12 +142,22 @@
 		{
 			id: "5CF6F93F5335FDEF"
 			tasks: [{
-				id: "70528A9556DC5898"
-				item: { count: 1, id: "kubejs:extremely_ultimate_machine_hull" }
+				id: "49F360333B1C092E"
+				item: { count: 1, id: "modern_industrialization:extremely_ultimate_machine_hull" }
 				type: "item"
 			}]
-			x: -1.5d
-			y: -0.5d
+			x: -3.0d
+			y: 1.0d
+		}
+		{
+			id: "022DCA1B15A017FD"
+			tasks: [{
+				id: "1E7E042944720D10"
+				item: { count: 1, id: "modern_industrialization:asgard_alloy_coil" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -2.0d
 		}
 	]
 }

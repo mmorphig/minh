@@ -90,8 +90,8 @@
 		{
 			id: "0B17350E6FAF0D82"
 			tasks: [{
-				id: "6215915C98ACA525"
-				item: { count: 1, id: "kubejs:ludicrous_machine_hull" }
+				id: "4A913C517C7E3D16"
+				item: { count: 1, id: "modern_industrialization:ludicrous_machine_hull" }
 				type: "item"
 			}]
 			x: 1.5d
@@ -106,6 +106,27 @@
 			}]
 			x: -1.5d
 			y: -2.5d
+		}
+		{
+			dependencies: ["33BE7610501AFB78"]
+			id: "741CB3E2125D47BB"
+			tasks: [{
+				id: "247DEE4C29449054"
+				item: { count: 1, id: "modern_industrialization:naquadah_alloy_coil" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			id: "33BE7610501AFB78"
+			tasks: [{
+				id: "37FAD0DB60ED1196"
+				item: { count: 1, id: "modern_industrialization:naquadah_alloy_ingot" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -5.5d
 		}
 	]
 }

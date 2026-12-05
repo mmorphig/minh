@@ -17,7 +17,7 @@ ServerEvents.recipes(event => {
     },
     'item_output': {
       'count': 1,
-      'id': 'kubejs:promethium'
+      'id': 'modern_industrialization:promethium_ingot'
     }
   })
 

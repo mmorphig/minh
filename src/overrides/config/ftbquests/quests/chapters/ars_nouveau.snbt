@@ -32,7 +32,7 @@
 			id: "7925063FA824254C"
 			tasks: [{
 				id: "28D36B26DF4353BE"
-				item: { count: 1, id: "arsmeteorites:ritual_conjure_meteorites" }
+				item: { components: { "ftbquests:missing_item": "arsmeteorites:ritual_conjure_meteorites" }, count: 1, id: "ftbquests:missing_item" }
 				type: "item"
 			}]
 			x: 2.0d
@@ -310,6 +310,7 @@
 		{
 			dependencies: ["240BEBF15017324A"]
 			id: "376DD9F683747260"
+			optional: true
 			tasks: [{
 				id: "230DF2B02DAA6BB2"
 				item: { count: 1, id: "ars_nouveau:blue_archwood_sapling" }
@@ -471,17 +472,6 @@
 			}]
 			x: -3.5d
 			y: 4.0d
-		}
-		{
-			dependencies: ["6EC06F1C50AD34CE"]
-			id: "58BCBB4F3FCEB4A7"
-			tasks: [{
-				id: "4A850EFF4F32E413"
-				item: { count: 1, id: "createarscompact:sorcerer_blaze_burner" }
-				type: "item"
-			}]
-			x: -3.5d
-			y: 5.5d
 		}
 	]
 }

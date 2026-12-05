@@ -310,6 +310,10 @@ ServerEvents.recipes(event => {
     "mekanism:hdpe_sheet", "extended_industrialization:hv_photovoltaic_cell"
   )
 
+  event.replaceInput({ output: "mekanism:solar_neutron_activator" },
+    "#c:ingots/bronze", "#c:plates/nuclear_alloy"
+  )
+
   event.replaceInput({ output: 'mekanism:chemical_dissolution_chamber' },
     "mekanism:ingot_refined_obsidian", "mekanism:alloy_reinforced"
   )

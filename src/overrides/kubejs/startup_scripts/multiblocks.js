@@ -366,14 +366,14 @@ MIMachineEvents.registerMachines(event => {
   )
 
   const casing = event.memberOfBlock(
-    "modern_industrialization:highly_advanced_machine_casing"
+    "modern_industrialization:ultimate_machine_casing"
   )
 
   const nuclear = event.memberOfBlock(
     "modern_industrialization:nuclear_casing"
   )
 
-  const shape = event.layeredShape('ev', [
+  const shape = event.layeredShape('utv', [
     ['HHH', 'NNN', 'HHH'],
     ['HCH', 'N N', 'HCH'],
     ['H#H', 'NNN', 'HHH']
@@ -453,6 +453,77 @@ MIMachineEvents.registerMachines(event => {
     slots => slots.addSlot(102, 47),
     'inv',
     'simple_computational_array',
+    true,
+    false,
+    false
+  )
+})
+
+//#endregion
+
+//#region Neutron Irradiator
+
+let NEUTRON_IRRADIATOR
+
+MIMachineEvents.registerRecipeTypes(event => {
+  NEUTRON_IRRADIATOR = event.register('neutron_irradiator')
+    .withItemInputs()
+    .withItemOutputs()
+    .withFluidInputs()
+    .withFluidOutputs()
+})
+
+//TODO: use proper shape, casings and custom front texture
+
+MIMachineEvents.registerMachines(event => {
+  const hatches = event.hatchOf(
+    "item_input",
+    "item_output",
+    "fluid_input",
+    "fluid_output",
+    "energy_input"
+  )
+
+  const casing = event.memberOfBlock(
+    "modern_industrialization:insane_machine_casing"
+  )
+
+  const nuclear = event.memberOfBlock(
+    "modern_industrialization:nuclear_casing"
+  )
+
+  const nuclearPipe = event.memberOfBlock(
+    "modern_industrialization:nuclear_alloy_machine_casing_pipe"
+  )
+
+  const glass = event.memberOfBlock(
+    "mekanismgenerators:reactor_glass"
+  )
+
+  const shape = event.layeredShape('inv', [
+    ['HHH', 'NNN', 'GGG', 'GGG', 'GGG', 'HHH'],
+    ['HCH', 'NPN', 'G G', 'G G', 'G G', 'HCH'],
+    ['H#H', 'NNN', 'GGG', 'GGG', 'GGG', 'HHH']
+  ])
+    .key("H", casing, hatches)
+    .key("N", nuclear, null)
+    .key("P", nuclearPipe, null)
+    .key("G", glass, null)
+    .key("C", casing, null)
+    .build()
+
+  event.simpleElectricCraftingMultiBlock(
+    'Neutron Irradiator',
+    'neutron_irradiator',
+    NEUTRON_IRRADIATOR,
+    shape,
+    event.progressBar(77, 33, 'arrow'),
+    slots => slots.addSlot(46, 27),
+    slots => slots.addSlot(102, 27),
+    slots => slots.addSlot(46, 47),
+    slots => slots.addSlot(102, 47),
+    'inv',
+    'particle_accelerator',
     true,
     false,
     false
