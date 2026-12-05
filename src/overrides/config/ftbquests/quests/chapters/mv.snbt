@@ -533,28 +533,6 @@
 			y: 5.0d
 		}
 		{
-			dependencies: ["3AC7AED4AD20F40F"]
-			id: "041210ABE6B4DA45"
-			tasks: [{
-				id: "79C0ABA9AFDE599B"
-				item: { count: 1, id: "modern_industrialization:turbo_machine_hull" }
-				type: "item"
-			}]
-			x: 11.0d
-			y: 1.5d
-		}
-		{
-			dependencies: ["041210ABE6B4DA45"]
-			id: "1852C2C743FA5A02"
-			tasks: [{
-				id: "6BE02140545EE157"
-				item: { count: 1, id: "modern_industrialization:pressurizer" }
-				type: "item"
-			}]
-			x: 12.5d
-			y: 1.5d
-		}
-		{
 			dependencies: ["05FF299AD73CF0BB"]
 			id: "383DB16396FAF1F6"
 			tasks: [{
@@ -578,17 +556,6 @@
 			}]
 			x: 2.0d
 			y: -4.5d
-		}
-		{
-			dependencies: ["041210ABE6B4DA45"]
-			id: "126CD2071BCFCA72"
-			tasks: [{
-				id: "6B665A3387D0C8F9"
-				item: { count: 1, id: "modern_industrialization:heat_exchanger" }
-				type: "item"
-			}]
-			x: 12.0d
-			y: 3.0d
 		}
 		{
 			dependencies: ["24DF2EC2BD9FBF8C"]
@@ -733,17 +700,6 @@
 			y: 1.5d
 		}
 		{
-			dependencies: ["1852C2C743FA5A02"]
-			id: "4D35F53967991169"
-			tasks: [{
-				id: "4B34BA21052D49D6"
-				item: { count: 1, id: "yet_another_industrialization:tempproof_air_intake" }
-				type: "item"
-			}]
-			x: 12.5d
-			y: 0.0d
-		}
-		{
 			dependencies: ["767DBCB917C14058"]
 			id: "1C90980B05DAD8CE"
 			tasks: [{
@@ -775,6 +731,50 @@
 			}]
 			x: 0.0d
 			y: -4.5d
+		}
+		{
+			dependencies: ["1852C2C743FA5A02"]
+			id: "4D35F53967991169"
+			tasks: [{
+				id: "4B34BA21052D49D6"
+				item: { count: 1, id: "yet_another_industrialization:tempproof_air_intake" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["041210ABE6B4DA45"]
+			id: "126CD2071BCFCA72"
+			tasks: [{
+				id: "6B665A3387D0C8F9"
+				item: { count: 1, id: "modern_industrialization:heat_exchanger" }
+				type: "item"
+			}]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3AC7AED4AD20F40F"]
+			id: "041210ABE6B4DA45"
+			tasks: [{
+				id: "79C0ABA9AFDE599B"
+				item: { count: 1, id: "modern_industrialization:turbo_machine_hull" }
+				type: "item"
+			}]
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["041210ABE6B4DA45"]
+			id: "1852C2C743FA5A02"
+			tasks: [{
+				id: "6BE02140545EE157"
+				item: { count: 1, id: "modern_industrialization:pressurizer" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 1.5d
 		}
 	]
 }

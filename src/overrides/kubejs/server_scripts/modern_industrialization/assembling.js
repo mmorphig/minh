@@ -265,6 +265,58 @@ ServerEvents.recipes(event => {
     ]
   }).id("kubejs:quantum_circuit_assembler")
 
+  event.remove({ output: "modern_industrialization:qubit" })
+  event.custom({
+    "type": "modern_industrialization:assembler",
+    "eu": 20,
+    "duration": 400,
+    "item_inputs": [
+      {
+        "item": "modern_industrialization:arithmetic_logic_unit",
+        "amount": 2
+      },
+      {
+        "tag": "modern_industrialization:sapphire",
+        "amount": 2
+      },
+      {
+        "tag": "modern_industrialization:tantalum_wire",
+        "amount": 4
+      },
+      {
+        "item" : "modern_industrialization:superconductor_wire",
+        "amount": 6
+      }
+    ],
+    "fluid_inputs": [
+      {
+        "fluid" : "modern_industrialization:cryofluid",
+        "amount": 250
+      },
+
+      {
+        "fluid" : "modern_industrialization:tritium",
+        "amount": 50
+      }
+    ],
+    "item_outputs": [
+      {
+        "item": "modern_industrialization:qubit",
+        "amount": 1
+      }
+    ],
+    "process_conditions": [
+      {
+        "type": "modern_industrialization:custom",
+        "custom_id": "advCleanroom"
+      },
+      {
+        "type": "modern_industrialization:dimension",
+        "dimension": "northstar:earth_orbit"
+      }
+    ]
+  }).id("kubejs:qubit_assembler")
+
   event.remove({ output: "northstar:targeting_computer"})
   event.custom({
     "type": "modern_industrialization:assembler",

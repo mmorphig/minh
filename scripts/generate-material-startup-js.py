@@ -202,12 +202,16 @@ def generate_material(name, config):
         tier = cable if isinstance(cable, str) else "lv"
         lines.append(f"      .cable({js_string(tier)})")
 
+    casing = config.get("casing", False)
+    if casing:
+        lines.append(f"      .machineCasing{title_case(casing), casing}")
+
     casing_special = config.get("casing_special", False)
     if casing_special:
         casing_name = (
             casing_special
             if isinstance(casing_special, str)
-            else title_case(name) + " Machine Casing"
+            else "Solid" + title_case(name) + " Machine Casing"
         )
         lines.append(f"      .specialCasing{title_case(casing_name), casing_name}")
 

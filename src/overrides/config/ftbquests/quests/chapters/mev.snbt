@@ -19,7 +19,7 @@
 				item: { count: 1, id: "modern_industrialization:nuclear_alloy_plate" }
 				type: "item"
 			}]
-			x: -1.0d
+			x: -0.5d
 			y: -1.5d
 		}
 		{
@@ -42,7 +42,7 @@
 				type: "item"
 			}]
 			x: 4.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["74BEC5038C69E628"]
@@ -67,7 +67,7 @@
 				type: "item"
 			}]
 			x: 0.5d
-			y: -0.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["7383F7D023B0CF23"]
@@ -98,7 +98,7 @@
 				type: "item"
 			}]
 			x: -1.0d
-			y: 0.5d
+			y: 0.0d
 		}
 		{
 			dependencies: ["6D131C12B66D749B"]
@@ -109,7 +109,7 @@
 				type: "item"
 			}]
 			x: 2.0d
-			y: 1.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["24DAF8BF0343BCED"]
@@ -119,8 +119,8 @@
 				item: { count: 1, id: "yet_another_industrialization:demon_core" }
 				type: "item"
 			}]
-			x: 1.0d
-			y: 2.5d
+			x: 2.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["24DAF8BF0343BCED"]
@@ -130,8 +130,8 @@
 				item: { count: 1, id: "yet_another_industrialization:nuclear_rod_irradiator" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: 3.0d
+			x: 1.5d
+			y: 1.5d
 		}
 		{
 			dependencies: ["6D131C12B66D749B"]
@@ -141,14 +141,11 @@
 				item: { count: 1, id: "modern_industrialization:breeder_uranium_238_fuel_rod_depleted" }
 				type: "item"
 			}]
-			x: 2.0d
-			y: -0.5d
+			x: 0.5d
+			y: 1.5d
 		}
 		{
-			dependencies: [
-				"7383F7D023B0CF23"
-				"6ECAF74492AA435E"
-			]
+			dependencies: ["373EB215CF4F31BC"]
 			id: "676C1302BA8BCE50"
 			tasks: [{
 				id: "2D245353E5EA9A2A"
@@ -271,15 +268,18 @@
 			y: -3.0d
 		}
 		{
-			dependencies: ["138B01923958E2E5"]
+			dependencies: [
+				"138B01923958E2E5"
+				"24DAF8BF0343BCED"
+			]
 			id: "21861B1C4611CF45"
 			tasks: [{
 				id: "2E67B1695AF2D925"
 				item: { count: 1, id: "modern_industrialization:neutron_irradiator" }
 				type: "item"
 			}]
-			x: 0.5d
-			y: -2.0d
+			x: 2.0d
+			y: -1.5d
 		}
 		{
 			dependencies: [
@@ -293,6 +293,20 @@
 				type: "item"
 			}]
 			x: 2.0d
+			y: -3.0d
+		}
+		{
+			dependencies: [
+				"6ECAF74492AA435E"
+				"7383F7D023B0CF23"
+			]
+			id: "373EB215CF4F31BC"
+			tasks: [{
+				id: "274FCDBBC04EFA0C"
+				item: { count: 1, id: "modern_industrialization:insane_machine_casing" }
+				type: "item"
+			}]
+			x: -5.5d
 			y: -3.0d
 		}
 	]

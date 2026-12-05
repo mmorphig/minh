@@ -88,6 +88,11 @@ MIMaterialEvents.modifyMaterial("silver", event => {
   })
 })
 
+MIMaterialEvents.modifyMaterial("iridium", event => {
+  event.builder
+    .machineCasing("Mega Machine Casing", "mega_machine_casing")
+})
+
 MIMachineEvents.addEbfTiers(event => {
   event.add("modern_industrialization:nichrome_coil", 512, "Nichrome")
   event.add("modern_industrialization:tpv_alloy_coil", 2048, "TPV Alloy")
