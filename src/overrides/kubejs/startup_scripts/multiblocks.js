@@ -500,9 +500,13 @@ MIMachineEvents.registerMachines(event => {
     "mekanismgenerators:reactor_glass"
   )
 
+  const emitter = event.memberOfBlock(
+    "kubejs:neutron_emitter"
+  )
+
   const shape = event.layeredShape('inv', [
     ['HHH', 'NNN', 'GGG', 'GGG', 'GGG', 'HHH'],
-    ['HCH', 'NPN', 'G G', 'G G', 'G G', 'HCH'],
+    ['HCH', 'NPN', 'GEG', 'GEG', 'GEG', 'HCH'],
     ['H#H', 'NNN', 'GGG', 'GGG', 'GGG', 'HHH']
   ])
     .key("H", casing, hatches)
@@ -510,6 +514,7 @@ MIMachineEvents.registerMachines(event => {
     .key("P", nuclearPipe, null)
     .key("G", glass, null)
     .key("C", casing, null)
+    .key("E", emitter, null)
     .build()
 
   event.simpleElectricCraftingMultiBlock(

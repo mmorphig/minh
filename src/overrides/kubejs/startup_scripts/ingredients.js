@@ -352,28 +352,18 @@ StartupEvents.registry('block', event => {
     .tag('minecraft:incorrect_for_gold_tool')
     .tag('minecraft:incorrect_for_wooden_tool')
   
-  /*function machineHull(tier) {
-    event.create(`${tier}_machine_hull`)
-      .fullBlock(true)
-      .soundType('metal')
-      .hardness(1)
-      .resistance(10)
-      .requiresTool(true)
-      .tag('minecraft:mineable/pickaxe')
-      .tag('minecraft:incorrect_for_gold_tool')
-      .tag('minecraft:incorrect_for_wooden_tool')
-  }
-
-  machineHull('insane')
-  machineHull('ludicrous')
-  machineHull('max')
-  machineHull('mega')
-  machineHull('extremely_ultimate')
-  machineHull('highly_ultimate')
-  machineHull('insanely_ultimate')
-  machineHull('mega_ultimate')
-  machineHull('ultimate')
-  machineHull('extended_ultimate')*/
+  event.create('neutron_emitter')
+    .displayName('Neutron Emitter')
+    .fullBlock(true)
+    .lightLevel(0.75)
+    .soundType('metal')
+    .hardness(2)
+    .resistance(10)
+    .requiresTool(true)
+    .tag('minecraft:mineable/pickaxe')
+    .tag('minecraft:needs_stone_tool')
+    .tag('minecraft:incorrect_for_gold_tool')
+    .tag('minecraft:incorrect_for_wooden_tool')
 })
 
 ItemEvents.modification(event => {

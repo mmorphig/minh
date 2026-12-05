@@ -137,7 +137,7 @@ ServerEvents.recipes(event => {
     "item_inputs": [
       {
         "amount": 4,
-        "item": "modern_industrialization:digital_circuit"
+        "item": "modern_industrialization:processing_unit"
       },
       {
         "amount": 1,

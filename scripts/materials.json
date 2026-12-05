@@ -1178,7 +1178,8 @@
     "raw_ore": true,
     "max_xp": 1,
     "min_xp": 1,
-    "crushed_dust": true
+    "crushed_dust": true,
+    "casing": "mega_machine_casing"
   },
   "beryl": {
     "material_set": "emerald",

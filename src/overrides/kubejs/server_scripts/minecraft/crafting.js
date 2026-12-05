@@ -526,6 +526,36 @@ ServerEvents.recipes(event => {
     D: 'modern_industrialization:solid_tantalum_carbide_machine_casing'
   })
 
+  event.shaped("modern_industrialization:insane_machine_casing", [
+    'ABA',
+    'BCB',
+    'ABA'
+  ], {
+    A: 'modern_industrialization:iridium_plate',
+    B: 'modern_industrialization:fluorite',
+    C: 'modern_industrialization:highly_advanced_machine_hull'
+  })
+
+  event.shaped("modern_industrialization:insane_machine_hull", [
+    ' D ',
+    'BCB',
+    'AAA'
+  ], {
+    A: 'modern_industrialization:superconductor_cable',
+    B: 'modern_industrialization:plutonium_battery',
+    C: 'modern_industrialization:insane_machine_casing',
+    D: 'kubejs:simple_computation_card'
+  })
+
+  event.shaped("modern_industrialization:ludicrous_machine_casing", [
+    'AAA',
+    'ABA',
+    'AAA'
+  ], {
+    A: 'modern_industrialization:naquadah_alloy_plate',
+    B: 'modern_industrialization:insane_machine_hull'
+  })
+
   // pointblank
   event.remove({ mod: "pointblank" })
   event.shapeless('pointblank:guninternals', [
