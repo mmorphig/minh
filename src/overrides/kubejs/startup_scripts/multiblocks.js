@@ -288,7 +288,7 @@ MIMachineEvents.registerMachines(event => {
     slots => slots.addSlot(56, 35),
     slots => slots.addSlot(102, 35),
     'ev',
-    'supercollider',
+    'particle_accelerator',
     true,
     false,
     false
@@ -529,6 +529,106 @@ MIMachineEvents.registerMachines(event => {
     slots => slots.addSlot(102, 47),
     'inv',
     'particle_accelerator',
+    true,
+    false,
+    false
+  )
+})
+
+//#endregion
+
+//#region Large Mixer
+
+let MIXER
+
+MIMachineEvents.registerRecipeTypes(event => {
+  MIXER = event.get('mixer')
+})
+
+MIMachineEvents.registerMachines(event => {
+  const hatches = event.hatchOf(
+    "item_input",
+    "item_output",
+    "fluid_input",
+    "fluid_output",
+    "energy_input"
+  )
+
+  const casing = event.memberOfBlock(
+    "modern_industrialization:solid_titanium_machine_casing"
+  )
+
+  const shape = event.layeredShape('titanium', [
+    ['HHH', 'CCC', 'HHH'],
+    ['HHH', 'C C', 'HHH'],
+    ['HHH', 'C#C', 'HHH']
+  ])
+    .key("H", casing, hatches)
+    .key("C", casing, null)
+    .build()
+
+  event.simpleElectricCraftingMultiBlock(
+    'Large Mixer',
+    'large_mixer',
+    MIXER,
+    shape,
+    event.progressBar(103, 33, "arrow"),
+    slots => slots.addSlots(62, 27, 2, 2),
+    slots => slots.addSlots(129, 27, 1, 2),
+    slots => slots.addSlots(42, 27, 1, 2),
+    slots => slots.addSlots(149, 27, 1, 2),
+    'titanium',
+    'mixer',
+    true,
+    false,
+    false
+  )
+})
+
+//#endregion
+
+//#region Large Chemical Reactor
+
+let CHEMICAL_REACTOR
+
+MIMachineEvents.registerRecipeTypes(event => {
+  CHEMICAL_REACTOR = event.get('chemical_reactor')
+})
+
+MIMachineEvents.registerMachines(event => {
+  const hatches = event.hatchOf(
+    "item_input",
+    "item_output",
+    "fluid_input",
+    "fluid_output",
+    "energy_input"
+  )
+
+  const casing = event.memberOfBlock(
+    "modern_industrialization:chemically_inert_machine_casing"
+  )
+
+  const shape = event.layeredShape('polytetrafluoroethylene', [
+    ['HHH', 'CCC', 'HHH'],
+    ['HHH', 'C C', 'HHH'],
+    ['HHH', 'C#C', 'HHH']
+  ])
+    .key("H", casing, hatches)
+    .key("C", casing, null)
+    .build()
+
+  event.simpleElectricCraftingMultiBlock(
+    'Large Chemical Reactor',
+    'large_chemical_reactor',
+    CHEMICAL_REACTOR,
+    shape,
+    event.progressBar(88, 35, "triple_arrow"),
+    slots => slots.addSlots(30, 27, 3, 1),
+    slots => slots.addSlots(116, 27, 3, 1),
+    slots => slots.addSlots(30, 47, 3, 1),
+    slots => slots.addSlots(116, 47, 3, 1),
+    'polytetrafluoroethylene',
+    'chemical_reactor',
     true,
     false,
     false

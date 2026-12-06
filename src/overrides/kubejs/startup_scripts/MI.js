@@ -119,3 +119,7 @@ MIRegistrationEvents.registerFluidNeutronInteractions(event => {
   // not quite what I want
   //event.register('mekanism:sodium', 0.5, 1, 'ultra_light', 0.05, 0.01, 0.15, 0.65, 'mekanism:superheated_sodium', 1, 1.0)
 })
+
+MIMachineEvents.registerCasings(event => {
+  event.registerBlockImitation("polytetrafluoroethylene", "modern_industrialization:chemically_inert_machine_casing", )
+})

@@ -960,6 +960,10 @@ def main():
     materials_json = json.loads(INPUT_FILE.read_text(encoding="utf-8"))
 
     for material, flags in materials_json.items():
+        if flags.get("no_recipes"):
+            print(f"\n{material}: skipped recipes due to flag")
+            continue
+
         material_dir = OUTPUT_DIR / material
         material_dir.mkdir(parents=True, exist_ok=True)
 

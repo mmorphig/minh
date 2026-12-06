@@ -14,6 +14,6 @@ ServerEvents.recipes(event => {
         "amount": 1,
         "item": "modern_industrialization:polonium_ingot"
       }
-    ],
+    ]
   }).id("kubejs:polonium_from_beta_decay")
 })
