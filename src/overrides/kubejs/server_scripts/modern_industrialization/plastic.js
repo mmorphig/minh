@@ -121,7 +121,7 @@ ServerEvents.recipes(event => {
     ],
     "result": {
       "count": 1,
-      "id": "modern_industrialization:chemically_inert_machine_casing_pipe"
+      "id": `${PTFE}_machine_casing_pipe`
     }
   })
 

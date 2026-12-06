@@ -59,7 +59,6 @@ ServerEvents.recipes(event => {
     }
   })
 
-  event.remove({ id: "mekanismelements:/condensentrating/rotary/nitrogen" })
   event.custom({
     type: "mekanism:rotary",
     chemical_input: {
@@ -96,6 +95,26 @@ ServerEvents.recipes(event => {
     },
     chemical_output: {
       id: "mekmm:uu_matter",
+      amount: 1
+    }
+  })
+
+  event.custom({
+    type: "mekanism:rotary",
+    chemical_input: {
+      chemical: "mekanism:hydrogen_chloride",
+      amount: 1
+    },
+    fluid_output: {
+      id: "modern_industrialization:hydrochloric_acid",
+      amount: 1
+    },
+    fluid_input: {
+      fluid: "modern_industrialization:hydrochloric_acid",
+      amount: 1
+    },
+    chemical_output: {
+      id: "mekanism:hydrogen_chloride",
       amount: 1
     }
   })

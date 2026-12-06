@@ -815,7 +815,7 @@
   },
   "phosphorus": {
     "material_set": "iron",
-    "color": "#EEEEEE",
+    "color": "#EE2222",
     "dark": false,
     "rotor": false,
     "blade": false,
@@ -925,7 +925,7 @@
     "crushed_dust": false
   },
   "polytetrafluoroethylene": {
-    "no_recipes": false,
+    "no_recipes": true,
     "material_set": "iron",
     "color": "#AAAAAA",
     "dark": false,

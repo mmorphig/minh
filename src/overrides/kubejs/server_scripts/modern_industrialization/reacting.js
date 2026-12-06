@@ -211,7 +211,7 @@ ServerEvents.recipes(event => {
     ],
     "fluid_inputs": [
       {
-        "fluid" : "mekanism:hydrogen_chloride",
+        "fluid" : "modern_industrialization:hydrochloric_acid",
         "amount" : 300
       }
     ],
@@ -304,7 +304,7 @@ ServerEvents.recipes(event => {
         "amount": 200
       },
       {
-        "fluid" : "mekanism:hydrogen_chloride",
+        "fluid" : "modern_industrialization:hydrochloric_acid",
         "amount" : 600
       }
     ],
@@ -391,7 +391,7 @@ ServerEvents.recipes(event => {
     ],
     "fluid_outputs": [
       {
-        "fluid" : "mekanism:hydrogen_chloride",
+        "fluid" : "modern_industrialization:hydrochloric_acid",
         "amount" : 1000
       }
     ]
@@ -495,7 +495,7 @@ ServerEvents.recipes(event => {
         "amount" : 1000
       },
       {
-        "fluid" : "mekanism:hydrogen_chloride",
+        "fluid" : "modern_industrialization:hydrochloric_acid",
         "amount" : 3000
       }
     ],
@@ -545,7 +545,7 @@ ServerEvents.recipes(event => {
         "amount" : 950
       },
       {
-        "fluid" : "mekanism:hydrogen_chloride",
+        "fluid" : "modern_industrialization:hydrochloric_acid",
         "amount" : 2850
       }
     ]

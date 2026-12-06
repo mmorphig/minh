@@ -90,7 +90,7 @@ ServerEvents.recipes(event => {
 
   //hydrochloric acid
   event.replaceInput({ input: Fluid.of('modern_industrialization:hydrochloric_acid') }, 
-    Fluid.of('modern_industrialization:hydrochloric_acid'), Fluid.of("mekanism:hydrogen_chloride")
+    Fluid.of('modern_industrialization:hydrochloric_acid'), Fluid.of("modern_industrialization:hydrochloric_acid")
   )
 
   //raw titanium
@@ -120,8 +120,4 @@ ServerEvents.recipes(event => {
 
   //steel
   replaceFull('mekanism:ingot_steel', 'modern_industrialization:steel_ingot')
-
-  // create bb stuff
-  replaceFull("createbb:crushed_zinc", "modern_industrialization:zinc_tiny_dust")
-  replaceFull("createbb:crushed_copper", "modern_industrialization:copper_tiny_dust")
 })

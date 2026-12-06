@@ -99,6 +99,8 @@ StartupEvents.registry('item', event => {
 
   event.create('infinity_lava_cell', 'custom_infinity_cell')
       .fluidType('minecraft:lava')
+
+  event.create('sodium_cyanide')
 })
 
 StartupEvents.registry('fluid', event => {
@@ -259,8 +261,74 @@ StartupEvents.registry('fluid', event => {
     .noBlock()
   
   event.create('molybdenum')
-    .displayName('MOlybdenum')
+    .displayName('Molybdenum')
     .tint(0x326F78)
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+    )
+    .noBucket()
+    .noBlock()
+
+  event.create('hydrogen_cyanide')
+    .displayName('Hydrogen Cyanide')
+    .tint(0xE8DFAF)
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+    )
+    .noBucket()
+    .noBlock()
+
+  event.create('benzyl_cyanide')
+    .displayName('Benzyl Cyanide')
+    .tint(0xE8DFAF)
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+    )
+    .noBucket()
+    .noBlock()
+
+    event.create('benzyl_chloride')
+    .displayName('Benzyl Chloride')
+    .tint(0xA8BF8F)
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+    )
+    .noBucket()
+    .noBlock()
+
+  event.create('carbon_monoxide')
+    .displayName('Carbon Monoxide')
+    .tint(0x999999)
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+    )
+    .noBucket()
+    .noBlock()
+
+  event.create('acetic_acid')
+    .displayName('Acetic Acid')
+    .tint(0x787878)
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+    )
+    .noBucket()
+    .noBlock()
+
+    event.create('methyl_acetate')
+    .displayName('Methyl Acetate')
+    .tint(0x787878)
     .type(type => type
       .renderType(3)
       .stillTexture('kubejs:block/thin_fluid_still')

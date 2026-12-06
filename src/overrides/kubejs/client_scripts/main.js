@@ -12,6 +12,7 @@ RecipeViewerEvents.removeEntriesCompletely('item', event => {
     "create:iron_sheet",
     "pointblank:printer",
     "createbb:crushed_zinc",
-    "createbb:crushed_copper"
+    "createbb:crushed_copper",
+    "createbb:nitrogen"
   ])
 })
