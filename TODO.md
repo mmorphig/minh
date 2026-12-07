@@ -29,6 +29,7 @@ Adding more tiered cables & removing mekanism cables, IE/SA wires.<br>
 Add way to exit the Minestuck Medium.<br>
 Set up proper steam and pre-steam non-seablock progression.<br>
 Fix titanium progression? Does it need fixing? idk<br>
+Add machine tiers to a whole lot of recipes since it's new.<br>
 
 # Materials:
 
