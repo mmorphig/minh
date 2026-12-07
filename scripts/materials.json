@@ -779,39 +779,395 @@
   "calcium": {
     "material_set": "iron",
     "color": "#EEEEEE",
-    "dark": false,
-    "rotor": false,
-    "blade": false,
-    "battery": false,
-    "ingot_block": true,
-    "dust_block": false,
-    "casing": false,
-    "casing_special": false,
-    "pipe_casing": false,
-    "barrel": false,
-    "tank": false,
-    "fuel_rods": false,
-    "drill": false,
-    "bolt": false,
-    "rod": false,
     "plate" : false,
-    "ingot" : false,
+    "ingot" : true,
     "dust" : true,
     "tiny_dust" : true,
-    "nugget" : false,
-    "ring" : false,
-    "gear" : false,
-    "curved_plate" : false,
-    "double_ingot" : false,
-    "large_plate" : false,
-    "hot_ingot" : false,
-    "coil": false,
-    "wire": false,
-    "cable": false,
-    "fine_wire": false,
-    "ore_block": false,
-    "raw_ore": false,
-    "crushed_dust": false
+    "nugget" : true
+  },
+  "boron": {
+    "material_set": "iron",
+    "color": "#B66BCE",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "potassium": {
+    "material_set": "iron",
+    "color": "#B88BE8",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "scandium": {
+    "material_set": "iron",
+    "color": "#70B8A8",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "gallium": {
+    "material_set": "iron",
+    "color": "#A4D7E8",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "germanium": {
+    "material_set": "iron",
+    "color": "#A18CBB",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "selenium": {
+    "material_set": "iron",
+    "color": "#D46B65",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "rubidium": {
+    "material_set": "iron",
+    "color": "#D66A9C",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "strontium": {
+    "material_set": "iron",
+    "color": "#E58A68",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "zicronium": {
+    "material_set": "iron",
+    "color": "#76A6B8",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "niobium": {
+    "material_set": "iron",
+    "color": "#6C83C4",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "technetium": {
+    "material_set": "iron",
+    "color": "#65A68C",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "ruthenium": {
+    "material_set": "iron",
+    "color": "#647C91",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "rhodium": {
+    "material_set": "iron",
+    "color": "#C5B4D9",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "indium": {
+    "material_set": "iron",
+    "color": "#82B9D1",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "tellurium": {
+    "material_set": "iron",
+    "color": "#9D8B5A",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "caesium": {
+    "material_set": "iron",
+    "color": "#E6A84B",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "barium": {
+    "material_set": "iron",
+    "color": "#65C28C",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "lanthanum": {
+    "material_set": "iron",
+    "color": "#8BB8D9",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "cerium": {
+    "material_set": "iron",
+    "color": "#C6A85B",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "praseodymium": {
+    "material_set": "iron",
+    "color": "#83B86B",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "samarium": {
+    "material_set": "iron",
+    "color": "#C28B65",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "europium": {
+    "material_set": "iron",
+    "color": "#E86D9C",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "gadolinium": {
+    "material_set": "iron",
+    "color": "#6FA8B8",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "terbium": {
+    "material_set": "iron",
+    "color": "#63C49B",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "dysprosium": {
+    "material_set": "iron",
+    "color": "#7B83C9",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "holmium": {
+    "material_set": "iron",
+    "color": "#D66B54",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "erbium": {
+    "material_set": "iron",
+    "color": "#D77BAE",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "thulium": {
+    "material_set": "iron",
+    "color": "#6B91D6",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "ytterbium": {
+    "material_set": "iron",
+    "color": "#A5A5C8",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "lutetium": {
+    "material_set": "iron",
+    "color": "#8B9E72",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "hafnium": {
+    "material_set": "iron",
+    "color": "#647F9E",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "rhenium": {
+    "material_set": "iron",
+    "color": "#A58BBD",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "thallium": {
+    "material_set": "iron",
+    "color": "#73A58B",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "astatine": {
+    "material_set": "iron",
+    "color": "#705C91",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "francium": {
+    "material_set": "iron",
+    "color": "#DB697D",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "radium": {
+    "material_set": "iron",
+    "color": "#76B88A",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "actinium": {
+    "material_set": "iron",
+    "color": "#718BC9",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "protactinium": {
+    "material_set": "iron",
+    "color": "#8D9EAD",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "neptunium": {
+    "material_set": "iron",
+    "color": "#4D9D9B",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "americium": {
+    "material_set": "iron",
+    "color": "#B77CC9",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "curium": {
+    "material_set": "iron",
+    "color": "#D78B68",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "berkelium": {
+    "material_set": "iron",
+    "color": "#6B9BCE",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "californium": {
+    "material_set": "iron",
+    "color": "#C96D91",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "einsteinium": {
+    "material_set": "iron",
+    "color": "#8A70B8",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "fermium": {
+    "material_set": "iron",
+    "color": "#6CAFA5",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "mendelevium": {
+    "material_set": "iron",
+    "color": "#B39A6A",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "nobelium": {
+    "material_set": "iron",
+    "color": "#9C83C9",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
+  },
+  "lawrencium": {
+    "material_set": "iron",
+    "color": "#C47C65",
+    "ingot_block": true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true
   },
   "phosphorus": {
     "material_set": "iron",

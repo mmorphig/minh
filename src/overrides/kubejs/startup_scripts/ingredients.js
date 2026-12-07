@@ -109,6 +109,7 @@ StartupEvents.registry('item', event => {
 })
 
 StartupEvents.registry('fluid', event => {
+  // TODO: make gases have the proper MI texture
   event.create('modern_industrialization:fluorine')
     .tint(0xD9E85A)
     .noBlock()
@@ -118,6 +119,66 @@ StartupEvents.registry('fluid', event => {
       .flowingTexture('kubejs:block/thin_fluid_flow')
       .density(-100)
     )
+
+  event.create('modern_industrialization:neon')
+    .tint(0xFF704D)
+    .noBlock()
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+      .density(-100)
+    )
+
+  event.create('modern_industrialization:krypton')
+    .tint(0x8B73C9)
+    .noBlock()
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+      .density(-100)
+    )
+
+  event.create('modern_industrialization:xenon')
+    .tint(0xA9A0DB)
+    .noBlock()
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+      .density(-100)
+    )
+
+  event.create('modern_industrialization:radon')
+    .tint(0x8979B8)
+    .noBlock()
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+      .density(-100)
+    )
+
+  event.create('modern_industrialization:bromine')
+    .tint(0x9B432E)
+    .noBlock()
+    .type(type => type
+      .renderType(2)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+    )
+    .noBlock()
+
+  event.create('modern_industrialization:mercury')
+    .tint(0x8D8D8D)
+    .noBlock()
+    .type(type => type
+      .renderType(0)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+    )
+    .noBlock()
 
   event.create('mineralized_water')
     .translationKey("fluid_type.kubejs.mineralized_water")
