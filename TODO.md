@@ -34,9 +34,7 @@ Add machine tiers to a whole lot of recipes since it's new.<br>
 # Materials:
 
 Manual tantalum carbide recipe, EBF Ta with carbon powder at 1024 EU/t.<br>
-HSS-G ingot production. Mixing steel with chromium, molybdenum, tungsten and vanadium.<br>
 Chaos ingot production.<br>
-Adding breeding U-238 fuel rods to autogen.<br>
 Probably some recipe autogen is missing, fill those in wherever needed.<br>
 Move kubejs MI materials to be MI-generated (ex: alumina).<br>
 Add some missing ores.<br>
@@ -98,8 +96,6 @@ Fix "cannot get config value before config is loaded" on world join, right now d
 # Mods
 
 Could remove Ars Nouveau, or have it be optional to automate.<br>
-Remove Ars Meteorites, Neo Vitae's meteors might work better.<br>
-Add something that removes the experimental settings warning?<br>
 Disable giving the player the forestry documentation book.<br>
 
 # General Minecraft Stuff
