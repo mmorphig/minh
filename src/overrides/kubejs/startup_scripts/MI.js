@@ -95,8 +95,8 @@ MIMachineEvents.addEbfTiers(event => {
   event.add("modern_industrialization:tantalum_carbide_coil", 16384, "Tantalum Carbide")
   event.add("modern_industrialization:naquadah_alloy_coil", 65536, "Naquadah Alloy")
   event.add("modern_industrialization:chaos_coil", 262144, "Chaos")
-  //event.add("modern_industrialization:quantum_alloy_coil", 1048576, "Quantum")
-  //event.add("modern_industrialization:overload_alloy_coil", 4194304, "Overload Alloy")
+  event.add("modern_industrialization:trinium_coil", 1048576, "Trinium")
+  event.add("modern_industrialization:crystaltine_coil", 4194304, "Crystaltine")
   event.add("modern_industrialization:asgard_alloy_coil", 16777216, "Asgard Alloy")
 })
 

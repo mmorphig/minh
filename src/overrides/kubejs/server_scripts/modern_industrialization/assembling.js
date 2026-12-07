@@ -226,7 +226,7 @@ ServerEvents.recipes(event => {
     "item_inputs": [
       {
         "amount": 4,
-        "item": "modern_industrialization:processing_unit"
+        "item": "kubejs:naquadah_enhanced_compute_unit"
       },
       {
         "amount": 2,

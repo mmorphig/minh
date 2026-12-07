@@ -101,6 +101,11 @@ StartupEvents.registry('item', event => {
       .fluidType('minecraft:lava')
 
   event.create('sodium_cyanide')
+
+  event.create('naquadah_enhanced_compute_unit')
+    .displayName('Naquadah-Enhanced Compute Unit')
+
+  event.create('crystaltine_processor')
 })
 
 StartupEvents.registry('fluid', event => {

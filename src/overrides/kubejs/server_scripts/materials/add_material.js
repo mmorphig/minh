@@ -305,9 +305,9 @@ ServerEvents.recipes(event => {
     })
   }
 
-  addMaterialRecipes('nichrome', true)
-  addMaterialRecipes('tpv_alloy', true)
-  addMaterialRecipes('pure_gold', false)
+  //addMaterialRecipes('nichrome', true)
+  //addMaterialRecipes('tpv_alloy', true)
+  //addMaterialRecipes('pure_gold', false)
   
   addHotIngotProcessing('modern_industrialization:kanthal', 32)
   //addHotIngotProcessing('modern_industrialization:nichrome', 128)
