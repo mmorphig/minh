@@ -112,6 +112,10 @@ def generate_material_data(material, flags, tags, translations):
 
     for flag, (suffix, display_name, kind) in parts.items():
         value = flags.get(flag, False)
+        english_name = title_case(material)
+
+        if flags.get("custom_name"):
+            english_name = flags.get("custom_name")
 
         if not enabled(value):
             continue
@@ -121,11 +125,11 @@ def generate_material_data(material, flags, tags, translations):
 
         if flag == "raw_ore":
             registry_id = f"{NAMESPACE}:raw_{material}"
-            translation_name = f"Raw {title_case(material)}"
+            translation_name = f"Raw {english_name}"
 
         elif flag == "crushed_dust":
             registry_id = f"{NAMESPACE}:{material}_crushed_dust"
-            translation_name = f"Crushed {title_case(material)}"
+            translation_name = f"Crushed {english_name}"
 
         elif flag in ("casing", "casing_special") and isinstance(value, str):
             registry_id = f"{NAMESPACE}:{snake_case(value)}"
@@ -133,7 +137,7 @@ def generate_material_data(material, flags, tags, translations):
 
         else:
             registry_id = f"{NAMESPACE}:{material}_{suffix}"
-            translation_name = f"{title_case(material)} {display_name}"
+            translation_name = f"{english_name} {display_name}"
 
         translation_key = f"{kind}.{registry_id.replace(':', '.', 1)}"
         translations[translation_key] = translation_name
@@ -151,7 +155,7 @@ def generate_material_data(material, flags, tags, translations):
 
             translations[
                 f"block.{NAMESPACE}.deepslate_{material}_ore"
-            ] = f"Deepslate {title_case(material)} Ore"
+            ] = f"Deepslate {english_name} Ore"
 
             add_tag(tags, f"ores/{material}", registry_id)
             add_tag(tags, f"ores/{material}", deepslate_id)
@@ -161,7 +165,7 @@ def generate_material_data(material, flags, tags, translations):
 
             translations[
                 f"block.{NAMESPACE}.raw_{material}_block"
-            ] = f"Block of Raw {title_case(material)}"
+            ] = f"Block of Raw {english_name}"
 
 
 def main():

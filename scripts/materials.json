@@ -634,7 +634,7 @@
     "dark": false,
     "rotor": false,
     "blade": false,
-    "battery": "ev",
+    "battery": "luv",
     "ingot_block": false,
     "dust_block": false,
     "casing": false,
@@ -776,10 +776,49 @@
     "raw_ore": false,
     "crushed_dust": false
   },
+  "sialon": {
+    "custom_name": "SiAlON",
+    "material_set": "iron",
+    "color": "#8C008C",
+    "ingot_block": true,
+    "drill": true,
+    "bolt": true,
+    "rod": true,
+    "plate" : true,
+    "ingot" : true,
+    "dust" : true,
+    "tiny_dust" : true,
+    "nugget" : true,
+    "gear" : true,
+    "curved_plate" : true
+  },
+  "potassium_chloride": {
+    "material_set": "crystal",
+    "color": "#EEEEFF",
+    "gem" : true,
+    "dust" : true,
+    "tiny_dust" : true,
+    "nugget" : true
+  },
+  "magnesium_chloride": {
+    "material_set": "crystal",
+    "color": "#FBFDFB",
+    "gem" : true,
+    "dust" : true,
+    "tiny_dust" : true,
+    "nugget" : true
+  },
+  "potassium_iodide": {
+    "material_set": "crystal",
+    "color": "#8C008C",
+    "gem" : true,
+    "dust" : true,
+    "tiny_dust" : true,
+    "nugget" : true
+  },
   "calcium": {
     "material_set": "iron",
     "color": "#EEEEEE",
-    "plate" : false,
     "ingot" : true,
     "dust" : true,
     "tiny_dust" : true,
@@ -1886,6 +1925,28 @@
   "phlogopite": {
     "material_set": "crystal",
     "color": "#956A47",
+    "dust": true,
+    "gem": true,
+    "ore_block": true,
+    "raw_ore": true,
+    "max_xp": 1,
+    "min_xp": 1,
+    "crushed_dust": true
+  },
+  "halite": {
+    "material_set": "crystal",
+    "color": "#EEDDFF",
+    "dust": true,
+    "gem": true,
+    "ore_block": true,
+    "raw_ore": true,
+    "max_xp": 1,
+    "min_xp": 1,
+    "crushed_dust": true
+  },
+  "sylvite": {
+    "material_set": "crystal",
+    "color": "#A73116",
     "dust": true,
     "gem": true,
     "ore_block": true,
