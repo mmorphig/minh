@@ -636,3 +636,58 @@ MIMachineEvents.registerMachines(event => {
 })
 
 //#endregion
+
+//#region Explosion Shatterer
+
+let EXPLOSION_SHATTERER
+
+MIMachineEvents.registerRecipeTypes(event => {
+  EXPLOSION_SHATTERER = event.register('explosion_shatterer')
+    .withItemInputs()
+    .withItemOutputs()
+})
+
+MIMachineEvents.registerMachines(event => {
+  const hatches = event.hatchOf(
+    "item_input",
+    "item_output",
+    "energy_input"
+  )
+
+  const casing = event.memberOfBlock(
+    "modern_industrialization:solid_titanium_machine_casing"
+  )
+
+  const detonation = event.memberOfBlock(
+    "yet_another_industrialization:detonation_chamber_casing"
+  )
+
+  const shape = event.layeredShape('titanium', [
+    ['HHH', 'EEE', 'EEE', 'CCC'],
+    ['HHH', 'E E', 'E E', 'CCC'],
+    ['H#H', 'EEE', 'EEE', 'CCC']
+  ])
+    .key("H", casing, hatches)
+    .key("C", casing, null)
+    .key("E", detonation, null)
+    .build()
+
+  event.simpleElectricCraftingMultiBlock(
+    'Eplosion Shatterer',
+    'explosion_shatterer',
+    EXPLOSION_SHATTERER,
+    shape,
+    event.progressBar(77, 33, "macerate"),
+    slots => slots.addSlot(56, 35),
+    slots => slots.addSlots(102, 27, 2, 2),
+    slots => {},
+    slots => {},
+    'titanium',
+    'implosion_compressor',
+    true,
+    false,
+    false
+  )
+})
+
+//#endregion

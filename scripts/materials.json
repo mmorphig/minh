@@ -582,7 +582,7 @@
     "curved_plate" : false,
     "double_ingot" : true,
     "large_plate" : false,
-    "hot_ingot" : false,
+    "hot_ingot" : 262144,
     "coil": false,
     "wire": false,
     "cable": false,
