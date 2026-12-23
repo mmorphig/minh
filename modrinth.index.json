@@ -936,21 +936,6 @@
       "fileSize": 858919
     },
     {
-      "path": "mods/portaljs-1.21.1-1.2.0.jar",
-      "hashes": {
-        "sha512": "c374ddcee1fce8651d6f489e0f4bb20806860c772aeccaac04d5ec5f265b9bf240adffe52ac7cb5dfa6e46cf00719391356cbcb717f9f1b7efa8ea0232fe3d10",
-        "sha1": "1ec4bd3c04bb9c96c6b39d3c3da32cd98c0c0375"
-      },
-      "env": {
-        "client": "required",
-        "server": "required"
-      },
-      "downloads": [
-        "https://cdn.modrinth.com/data/qgrvoFmg/versions/Puan4Nsq/portaljs-1.21.1-1.2.0.jar"
-      ],
-      "fileSize": 225824
-    },
-    {
       "path": "mods/pamhc2foodextended-NEOFORGE-1.21.1-1.0.0.jar",
       "hashes": {
         "sha512": "bda4ab7dcd172a8f6cd1aa98de7c663bc6803aa2856df95d0c21ced90e4a2c6c27e9976a78809ca078e7489678c0106fd81b07eec7ac429628dd9945375eecb0",
