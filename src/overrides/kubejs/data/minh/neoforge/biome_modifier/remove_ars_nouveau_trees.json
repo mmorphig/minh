@@ -1,0 +1,9 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": "#teyvat:teyvat_dimension_biomes",
+  "features": [
+    "ars_nouveau:placed_mixed_archwoods",
+    "ars_nouveau:placed_dense_archwoods"
+  ],
+  "steps": "vegetal_decoration"
+}

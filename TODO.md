@@ -42,7 +42,7 @@ Add certus quartz ore.<br>
 Change ore generation to be less realism and more proper game balance.<br>
 Implement more complex ore processing trees for higher yield and byproducts.<br>
 Maybe add more custom parts for materials?<br>
-Remove expression and pneumaticcraft oil generation.<br>
+Remove expression oil generation.<br>
 Make raw material centrifuging take into account the weight, so one dust doesn't turn into 30 or whatever.<br>
 Add palladium obtaining from platinum-group stuff maybe nuclear cell reprocessing.<br>
 Add osmium obtaining from platinum-group stuff (oh so I understand why the platline exists).<br>
