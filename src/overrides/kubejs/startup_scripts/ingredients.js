@@ -359,7 +359,7 @@ StartupEvents.registry('fluid', event => {
     .noBucket()
     .noBlock()
 
-    event.create('benzyl_chloride')
+  event.create('benzyl_chloride')
     .displayName('Benzyl Chloride')
     .tint(0xA8BF8F)
     .type(type => type
@@ -392,9 +392,20 @@ StartupEvents.registry('fluid', event => {
     .noBucket()
     .noBlock()
 
-    event.create('methyl_acetate')
+  event.create('methyl_acetate')
     .displayName('Methyl Acetate')
     .tint(0x787878)
+    .type(type => type
+      .renderType(3)
+      .stillTexture('kubejs:block/thin_fluid_still')
+      .flowingTexture('kubejs:block/thin_fluid_flow')
+    )
+    .noBucket()
+    .noBlock()
+
+  event.create('modern_industrialization:spacetime')
+    .displayName('Spacetime')
+    .tint(0x000000) // TODO: needs custom texture
     .type(type => type
       .renderType(3)
       .stillTexture('kubejs:block/thin_fluid_still')
