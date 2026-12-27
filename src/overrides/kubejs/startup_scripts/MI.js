@@ -29,6 +29,7 @@ MIMaterialEvents.addMaterials(event => {
   )
 })
 
+// TODO: MI's ruby and sulfur texture autogen is somehow broken
 MIMaterialEvents.modifyMaterial("ruby", event => {
   event.builder
   .addParts("gem")
