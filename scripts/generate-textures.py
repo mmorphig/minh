@@ -27,7 +27,8 @@ ITEM_TEXTURES = {
     "blade": "blade",
     "wire": "wire",
     "crushed_dust": "crushed_dust",
-    "double_ingot": "double_ingot"
+    "double_ingot": "double_ingot",
+    "gem": "gem"
 }
 
 LAYERED_ITEMS = {
@@ -401,17 +402,6 @@ def make_raw_textures(material, material_set, color):
     if material_set == "iridium":
         material_set = "iron"
 
-    #if it doesn't have a raw material, create the equivalent gem instead
-    if material_set == "lapis":
-        if make_item_texture(material, color, "lapis", form_name=False):
-            return 1
-    elif material_set == "emerald":
-        if make_item_texture(material, color, "emerald", form_name=False):
-            return 1
-    elif material_set == "crystal":
-        if make_item_texture(material, color, "crystal", form_name=False):
-            return 1
-
     raw_item_path = SOURCE_DIR / "raw" / f"{material_set}.png"
     raw_item = load_texture(raw_item_path)
 
@@ -504,20 +494,22 @@ def generate_material(material, config):
         if value is False or value is None:
             continue
 
-        if form == "ingot" and material_set == "emerald":
-            source_name = "emerald"
-            form = "emerald"
-        elif form == "ingot" and material_set == "crystal":
-            source_name = "crystal"
-            form = "crystal"
-        if form == "ingot" and material_set == "lapis":
-            source_name = "lapis"
-            form = "lapis"
-        if form == "ingot" and material_set == "coal":
-            source_name = "coal"
-            form = "coal"
+        new_form = form
 
-        if make_item_texture(material, color, form, source_name, shiny=(value == "shiny")):
+        if form == "ingot" or form == "gem" and material_set == "emerald":
+            source_name = "emerald"
+            new_form = "emerald"
+        elif form == "ingot" or form == "gem" and material_set == "crystal":
+            source_name = "crystal"
+            new_form = "crystal"
+        elif form == "ingot" or form == "gem" and material_set == "lapis":
+            source_name = "lapis"
+            new_form = "lapis"
+        elif form == "ingot" or form == "gem" and material_set == "coal":
+            source_name = "coal"
+            new_form = "coal"
+
+        if make_item_texture(material, color, new_form, source_name, shiny=(value == "shiny"), form_name=(form != "gem")):
             generated += 1
 
     if enabled(config, "hot_ingot"):
